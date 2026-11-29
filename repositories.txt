@@ -10570,3 +10570,4 @@ https://github.com/12ib21/ESP32-Mqtt
 https://github.com/Gejakem/TimedBounce2
 https://github.com/ROLL-BIT/esp32_voz_sintetica
 https://github.com/dhruvkotian/esp32s3-llm-runtime
+https://github.com/KostaD02/FlipperLog
