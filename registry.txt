@@ -10561,3 +10561,4 @@ https://github.com/Gejakem/TimedBounce2.git|Contributed|TimedBounce2
 https://github.com/12ib21/ESP32-Mqtt.git|Contributed|ESP32-Mqtt
 https://github.com/ROLL-BIT/esp32_voz_sintetica.git|Contributed|esp32_voz_sintetica
 https://github.com/Hsabit/MOTOR_TB6612FNG.git|Contributed|MOTOR_TB6612FNG
+https://github.com/dhruvkotian/esp32s3-llm-runtime.git|Contributed|ESP32-S3 LLM Runtime
