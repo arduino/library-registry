@@ -10559,3 +10559,4 @@ https://github.com/HomeSpan/SpanCast.git|Contributed|SpanCast
 https://gitlab.com/vieiderelias-unibz/qdollarrecognizer.git|Contributed|QDollarRecognizer
 https://github.com/Gejakem/TimedBounce2.git|Contributed|TimedBounce2
 https://github.com/12ib21/ESP32-Mqtt.git|Contributed|ESP32-Mqtt
+https://github.com/ROLL-BIT/esp32_voz_sintetica.git|Contributed|esp32_voz_sintetica
