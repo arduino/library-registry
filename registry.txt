@@ -10563,3 +10563,4 @@ https://github.com/ROLL-BIT/esp32_voz_sintetica.git|Contributed|esp32_voz_sintet
 https://github.com/Hsabit/MOTOR_TB6612FNG.git|Contributed|MOTOR_TB6612FNG
 https://github.com/dhruvkotian/esp32s3-llm-runtime.git|Contributed|ESP32-S3 LLM Runtime
 https://github.com/KostaD02/FlipperLog.git|Contributed|FlipperLog
+https://github.com/sunfounder/arduino-nano-esp32-extension.git|Contributed|SunFounder Nano ESP32 Extension
