@@ -10566,3 +10566,4 @@ https://github.com/KostaD02/FlipperLog.git|Contributed|FlipperLog
 https://github.com/sunfounder/arduino-nano-esp32-extension.git|Contributed|SunFounder Nano ESP32 Extension
 https://github.com/tinyalg/BleKbdHost-Arduino.git|Contributed|BleKbdHost
 https://github.com/nulllab-arduino/aq01_arduino_lib.git|Contributed|nulllab_aq01
+https://github.com/TakamoriRobot/HIRO_RealTime.git|Contributed|HIRO Real Time
