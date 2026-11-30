@@ -10576,3 +10576,4 @@ https://github.com/tinyalg/BleKbdHost-Arduino
 https://github.com/nulllab-arduino/aq01_arduino_lib
 https://github.com/TakamoriRobot/HIRO_RealTime
 https://github.com/wmacevoy/ACZCPWM
+https://github.com/loic-daigle/HotplateCore
