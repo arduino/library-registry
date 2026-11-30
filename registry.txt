@@ -10567,3 +10567,4 @@ https://github.com/sunfounder/arduino-nano-esp32-extension.git|Contributed|SunFo
 https://github.com/tinyalg/BleKbdHost-Arduino.git|Contributed|BleKbdHost
 https://github.com/nulllab-arduino/aq01_arduino_lib.git|Contributed|nulllab_aq01
 https://github.com/TakamoriRobot/HIRO_RealTime.git|Contributed|HIRO Real Time
+https://github.com/wmacevoy/ACZCPWM.git|Contributed|ACZCPWM
