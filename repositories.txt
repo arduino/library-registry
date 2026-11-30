@@ -10572,3 +10572,4 @@ https://github.com/ROLL-BIT/esp32_voz_sintetica
 https://github.com/dhruvkotian/esp32s3-llm-runtime
 https://github.com/KostaD02/FlipperLog
 https://github.com/sunfounder/arduino-nano-esp32-extension
+https://github.com/tinyalg/BleKbdHost-Arduino
