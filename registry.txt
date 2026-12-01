@@ -10570,3 +10570,4 @@ https://github.com/TakamoriRobot/HIRO_RealTime.git|Contributed|HIRO Real Time
 https://github.com/wmacevoy/ACZCPWM.git|Contributed|ACZCPWM
 https://github.com/loic-daigle/HotplateCore.git|Contributed|HotplateCore
 https://github.com/CostelloTechnical/MegaOpcua.git|Contributed|MegaOpcua
+https://github.com/UNIT-Electronics-MX/unit_fork_devlab_scd4x_library.git|Contributed|DevLab_SCD4x
