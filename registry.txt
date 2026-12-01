@@ -10573,3 +10573,4 @@ https://github.com/CostelloTechnical/MegaOpcua.git|Contributed|MegaOpcua
 https://github.com/UNIT-Electronics-MX/unit_fork_devlab_scd4x_library.git|Contributed|DevLab_SCD4x
 https://github.com/sparkfun/SparkFun_Iridium_9604_Library.git|Contributed|SparkFun Iridium 9604
 https://github.com/Agriculture-Service-of-Product-Farm/AgriQLEdge.git|Contributed|AgriQLEdge
+https://github.com/TEXHOUM/ALPHABOT.git|Contributed|TEXHOUM_ALPHABOT
