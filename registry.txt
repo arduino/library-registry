@@ -10571,3 +10571,4 @@ https://github.com/wmacevoy/ACZCPWM.git|Contributed|ACZCPWM
 https://github.com/loic-daigle/HotplateCore.git|Contributed|HotplateCore
 https://github.com/CostelloTechnical/MegaOpcua.git|Contributed|MegaOpcua
 https://github.com/UNIT-Electronics-MX/unit_fork_devlab_scd4x_library.git|Contributed|DevLab_SCD4x
+https://github.com/sparkfun/SparkFun_Iridium_9604_Library.git|Contributed|SparkFun Iridium 9604
