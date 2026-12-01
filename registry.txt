@@ -10569,3 +10569,4 @@ https://github.com/nulllab-arduino/aq01_arduino_lib.git|Contributed|nulllab_aq01
 https://github.com/TakamoriRobot/HIRO_RealTime.git|Contributed|HIRO Real Time
 https://github.com/wmacevoy/ACZCPWM.git|Contributed|ACZCPWM
 https://github.com/loic-daigle/HotplateCore.git|Contributed|HotplateCore
+https://github.com/CostelloTechnical/MegaOpcua.git|Contributed|MegaOpcua
