@@ -10580,3 +10580,4 @@ https://github.com/TakamoriRobot/HIRO_RealTime
 https://github.com/wmacevoy/ACZCPWM
 https://github.com/loic-daigle/HotplateCore
 https://github.com/CostelloTechnical/MegaOpcua
+https://github.com/Agriculture-Service-of-Product-Farm/AgriQLEdge
