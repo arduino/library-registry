@@ -10591,3 +10591,4 @@ https://github.com/Lonely-Binary/LonelyBinaryDisplay
 https://github.com/Lonely-Binary/LonelyBinaryLVGL
 https://github.com/naruttre-hub/ESS_Motion2350Pro
 https://github.com/tarcinrobotics/MbedoConnect-Arduino
+https://github.com/iotflows/iotflows-device-arduino
