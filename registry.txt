@@ -10576,3 +10576,4 @@ https://github.com/Agriculture-Service-of-Product-Farm/AgriQLEdge.git|Contribute
 https://github.com/TEXHOUM/ALPHABOT.git|Contributed|TEXHOUM_ALPHABOT
 https://github.com/jacksonTC123/MPS20N0040D_Multi.git|Contributed|MPS20N0040D_Multi
 https://github.com/jacksonTC123/SoftActuator_EKF.git|Contributed|SoftActuator_EKF
+https://github.com/cielhaidir/openiot.git|Contributed|OpenIoT
