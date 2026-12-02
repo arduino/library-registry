@@ -10583,3 +10583,4 @@ https://github.com/Lonely-Binary/LonelyBinaryLVGL.git|Contributed|Lonely Binary 
 https://github.com/naruttre-hub/ESS_Motion2350Pro.git|Contributed|ESS_Motion2350Pro
 https://github.com/tanakamasayuki/TinyGFX.git|Contributed|TinyGFX
 https://github.com/tarcinrobotics/MbedoConnect-Arduino.git|Contributed|MbedoConnect
+https://github.com/iotflows/iotflows-device-arduino.git|Contributed|IoTFlows Device
