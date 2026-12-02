@@ -10580,3 +10580,4 @@ https://github.com/cielhaidir/openiot.git|Contributed|OpenIoT
 https://github.com/Lonely-Binary/LonelyBinaryGFX.git|Contributed|Lonely Binary GFX
 https://github.com/Lonely-Binary/LonelyBinaryDisplay.git|Contributed|Lonely Binary Display
 https://github.com/Lonely-Binary/LonelyBinaryLVGL.git|Contributed|Lonely Binary LVGL
+https://github.com/naruttre-hub/ESS_Motion2350Pro.git|Contributed|ESS_Motion2350Pro
