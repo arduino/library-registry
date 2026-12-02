@@ -10588,3 +10588,4 @@ https://github.com/cielhaidir/openiot
 https://github.com/Lonely-Binary/LonelyBinaryGFX
 https://github.com/Lonely-Binary/LonelyBinaryDisplay
 https://github.com/Lonely-Binary/LonelyBinaryLVGL
+https://github.com/naruttre-hub/ESS_Motion2350Pro
