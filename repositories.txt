@@ -10593,3 +10593,4 @@ https://github.com/naruttre-hub/ESS_Motion2350Pro
 https://github.com/tarcinrobotics/MbedoConnect-Arduino
 https://github.com/iotflows/iotflows-device-arduino
 https://github.com/iotflows/iotflows-mtconnect-arduino
+https://github.com/zealyeninfotech/IoTZap
