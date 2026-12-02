@@ -10594,3 +10594,4 @@ https://github.com/tarcinrobotics/MbedoConnect-Arduino
 https://github.com/iotflows/iotflows-device-arduino
 https://github.com/iotflows/iotflows-mtconnect-arduino
 https://github.com/zealyeninfotech/IoTZap
+https://github.com/dac1e/ZModemNonBlocking
