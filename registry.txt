@@ -10585,3 +10585,4 @@ https://github.com/tanakamasayuki/TinyGFX.git|Contributed|TinyGFX
 https://github.com/tarcinrobotics/MbedoConnect-Arduino.git|Contributed|MbedoConnect
 https://github.com/iotflows/iotflows-device-arduino.git|Contributed|IoTFlows Device
 https://github.com/iotflows/iotflows-mtconnect-arduino.git|Contributed|IoTFlows MTConnect
+https://github.com/zealyeninfotech/IoTZap.git|Contributed|IoTZap
