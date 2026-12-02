@@ -7725,6 +7725,7 @@ https://github.com/tanakamasayuki/EspUsbDevice
 https://github.com/tanakamasayuki/EspBle
 https://github.com/tanakamasayuki/ESP32KeyBridge
 https://github.com/tanakamasayuki/PCMFlowBluetooth
+https://github.com/tanakamasayuki/TinyGFX
 https://github.com/Open-Embedded-Probe/oep-probe-arduino
 https://github.com/TanPitch/ButtonKing
 https://github.com/TaraHoleInIt/Subpixie
