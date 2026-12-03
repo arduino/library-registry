@@ -10587,3 +10587,4 @@ https://github.com/iotflows/iotflows-device-arduino.git|Contributed|IoTFlows Dev
 https://github.com/iotflows/iotflows-mtconnect-arduino.git|Contributed|IoTFlows MTConnect
 https://github.com/zealyeninfotech/IoTZap.git|Contributed|IoTZap
 https://github.com/dac1e/ZModemNonBlocking.git|Contributed|ZModemNonBlocking
+https://github.com/mochawaffles/MochaWaffles_TMP20_Library.git|Contributed|MochaWaffles TMP20 Library
