@@ -10594,3 +10594,4 @@ https://github.com/robiduck/temelcizgi_rushb.git|Contributed|temelcizgi_rushb
 https://github.com/FluxGarage/LED-Animator.git|Contributed|FluxGarage LED Animator
 https://github.com/robiduck/Leonardo_v2.git|Contributed|Leonardo_v2
 https://github.com/robiduck/Donatello_v1.git|Contributed|Donatello_v1
+https://github.com/robiduck/Leonardo_v1.git|Contributed|Leonardo_v1
