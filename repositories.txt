@@ -10598,3 +10598,4 @@ https://github.com/dac1e/ZModemNonBlocking
 https://github.com/mochawaffles/MochaWaffles_TMP20_Library
 https://github.com/mochawaffles/MochaWaffles_MCP9700
 https://github.com/BestModules-Libraries/BM32S212x-1
+https://github.com/FluxGarage/LED-Animator
