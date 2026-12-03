@@ -10521,7 +10521,7 @@ https://github.com/Freenove/Freenove_7_Inch_TouchScreen_Driver
 https://github.com/Freenove/Freenove_Es8311_Audio_Driver
 https://github.com/kdi6033/I2R_PLC
 https://github.com/Ifty3/EasyESPWiFi
-https://github.com/syntax1269/I2C-microSD-Expansion
+https://github.com/syntax1269/I2C-microSD-Expansion_Arduino
 https://github.com/copida/WebSerialSim
 https://github.com/Someone275/Box-io
 https://github.com/Riktor1990/SBUS2-Telemetry
