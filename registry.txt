@@ -10589,3 +10589,4 @@ https://github.com/zealyeninfotech/IoTZap.git|Contributed|IoTZap
 https://github.com/dac1e/ZModemNonBlocking.git|Contributed|ZModemNonBlocking
 https://github.com/mochawaffles/MochaWaffles_TMP20_Library.git|Contributed|MochaWaffles TMP20 Library
 https://github.com/mochawaffles/MochaWaffles_MCP9700.git|Contributed|MochaWaffles_MCP9700
+https://github.com/BestModules-Libraries/BM32S212x-1.git|Contributed|BM32S212x-1
