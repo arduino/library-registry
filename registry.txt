@@ -10591,3 +10591,4 @@ https://github.com/mochawaffles/MochaWaffles_TMP20_Library.git|Contributed|Mocha
 https://github.com/mochawaffles/MochaWaffles_MCP9700.git|Contributed|MochaWaffles_MCP9700
 https://github.com/BestModules-Libraries/BM32S212x-1.git|Contributed|BM32S212x-1
 https://github.com/robiduck/temelcizgi_rushb.git|Contributed|temelcizgi_rushb
+https://github.com/FluxGarage/LED-Animator.git|Contributed|FluxGarage LED Animator
