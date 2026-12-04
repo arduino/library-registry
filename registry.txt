@@ -10601,3 +10601,4 @@ https://github.com/cjproc/SMRT_Acceleration_Expt.git|Contributed|SMRT_Accelerati
 https://github.com/lsdlsd88/I2SRMTSerial.git|Contributed|I2SRMTSerial
 https://github.com/admin3314/Vira_LLP.git|Contributed|Vira_LLP
 https://github.com/admin3314/Vira_WiFi_Manager.git|Contributed|Vira WiFi Manager
+https://github.com/licheez/makers-lln-mrw.git|Contributed|MakersLlnMrw
