@@ -10602,3 +10602,4 @@ https://github.com/lsdlsd88/I2SRMTSerial.git|Contributed|I2SRMTSerial
 https://github.com/admin3314/Vira_LLP.git|Contributed|Vira_LLP
 https://github.com/admin3314/Vira_WiFi_Manager.git|Contributed|Vira WiFi Manager
 https://github.com/licheez/makers-lln-mrw.git|Contributed|MakersLlnMrw
+https://github.com/jabezwinston/MicroWAP-Browser.git|Contributed|MicroWAP Browser
