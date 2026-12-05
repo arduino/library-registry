@@ -10614,3 +10614,4 @@ https://github.com/admin3314/Vira_WiFi_Manager
 https://github.com/jabezwinston/MicroWAP-Browser
 https://github.com/edt993/LoRaSecure
 https://github.com/RigelSixSix/XDB401-I2C
+https://github.com/ExpressAI-SWE/TinyMotor
