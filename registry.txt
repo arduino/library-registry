@@ -10607,3 +10607,4 @@ https://github.com/FoxyTech-Git/SDArray.git|Contributed|SDArray
 https://github.com/edt993/LoRaSecure.git|Contributed|LoRaSecure
 https://github.com/RigelSixSix/XDB401-I2C.git|Contributed|XDB401
 https://github.com/ExpressAI-SWE/TinyMotor.git|Contributed|TinyMotor
+https://github.com/DevNgin-org/AirNgin-ESP8266-Arduino.git|Contributed|AirNginESP8266
