@@ -10606,3 +10606,4 @@ https://github.com/jabezwinston/MicroWAP-Browser.git|Contributed|MicroWAP Browse
 https://github.com/FoxyTech-Git/SDArray.git|Contributed|SDArray
 https://github.com/edt993/LoRaSecure.git|Contributed|LoRaSecure
 https://github.com/RigelSixSix/XDB401-I2C.git|Contributed|XDB401
+https://github.com/ExpressAI-SWE/TinyMotor.git|Contributed|TinyMotor
