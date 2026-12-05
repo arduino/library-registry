@@ -2393,6 +2393,7 @@ https://github.com/CalvinBultz/LightningStepper
 https://github.com/CamelCaseName/HUB75Enano
 https://github.com/CamelCaseName/HUB75nano
 https://github.com/CanSatKit/CanSatKitLibrary
+https://github.com/CanSatKit/CanSatKit-v2-library
 https://github.com/careyi3/MovingAverage
 https://github.com/carlosefr/magstripelib
 https://github.com/carlosefr/pcd8544
