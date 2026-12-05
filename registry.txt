@@ -10608,3 +10608,4 @@ https://github.com/edt993/LoRaSecure.git|Contributed|LoRaSecure
 https://github.com/RigelSixSix/XDB401-I2C.git|Contributed|XDB401
 https://github.com/ExpressAI-SWE/TinyMotor.git|Contributed|TinyMotor
 https://github.com/DevNgin-org/AirNgin-ESP8266-Arduino.git|Contributed|AirNginESP8266
+https://github.com/jon-arduino/ESP32PhoneDisplay.git|Contributed|ESP32PhoneDisplay
