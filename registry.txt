@@ -10605,3 +10605,4 @@ https://github.com/licheez/makers-lln-mrw.git|Contributed|MakersLlnMrw
 https://github.com/jabezwinston/MicroWAP-Browser.git|Contributed|MicroWAP Browser
 https://github.com/FoxyTech-Git/SDArray.git|Contributed|SDArray
 https://github.com/edt993/LoRaSecure.git|Contributed|LoRaSecure
+https://github.com/RigelSixSix/XDB401-I2C.git|Contributed|XDB401
