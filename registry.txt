@@ -10611,3 +10611,4 @@ https://github.com/DevNgin-org/AirNgin-ESP8266-Arduino.git|Contributed|AirNginES
 https://github.com/jon-arduino/ESP32PhoneDisplay.git|Contributed|ESP32PhoneDisplay
 https://github.com/CanSatKit/CanSatKit-v2-library.git|Contributed|CanSat Kit v2 library
 https://github.com/lAvArt/twinlet-arduino.git|Contributed|Twinlet
+https://github.com/jdsantos1994/TankPumpGuard.git|Contributed|TankPumpGuard
