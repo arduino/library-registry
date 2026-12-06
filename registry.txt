@@ -10613,3 +10613,4 @@ https://github.com/CanSatKit/CanSatKit-v2-library.git|Contributed|CanSat Kit v2 
 https://github.com/lAvArt/twinlet-arduino.git|Contributed|Twinlet
 https://github.com/jdsantos1994/TankPumpGuard.git|Contributed|TankPumpGuard
 https://github.com/ExpressAI-SWE/DriveKit.git|Contributed|DriveKit
+https://github.com/Formigs/Formigo_RTC_DS3231_TimeTemp.git|Contributed|Formigo_RTC_DS3231_TimeTemp
