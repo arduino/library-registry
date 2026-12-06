@@ -10612,3 +10612,4 @@ https://github.com/jon-arduino/ESP32PhoneDisplay.git|Contributed|ESP32PhoneDispl
 https://github.com/CanSatKit/CanSatKit-v2-library.git|Contributed|CanSat Kit v2 library
 https://github.com/lAvArt/twinlet-arduino.git|Contributed|Twinlet
 https://github.com/jdsantos1994/TankPumpGuard.git|Contributed|TankPumpGuard
+https://github.com/ExpressAI-SWE/DriveKit.git|Contributed|DriveKit
