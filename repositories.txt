@@ -7393,6 +7393,7 @@ https://github.com/sparkfun/SparkFun_RV-8803_Arduino_Library
 https://github.com/sparkfun/SparkFun_SCD30_Arduino_Library
 https://github.com/sparkfun/SparkFun_SCD4x_Arduino_Library
 https://github.com/sparkfun/SparkFun_SDP3x_Arduino_Library
+https://github.com/sparkfun/SparkFun_Septentrio_GNSS
 https://github.com/sparkfun/SparkFun_Serial_Controlled_Motor_Driver_Arduino_Library
 https://github.com/sparkfun/SparkFun_SerLCD_Arduino_Library
 https://github.com/sparkfun/SparkFun_SGP30_Arduino_Library
