@@ -10620,3 +10620,4 @@ https://github.com/nextreeid/nextree-iot-firmware.git|Contributed|NextreeIoT
 https://github.com/Gjorgjevikj/yaPushButton.git|Contributed|yaPushButton
 https://github.com/jon-arduino/ESP32WebDisplay.git|Contributed|ESP32WebDisplay
 https://github.com/mochawaffles/MochaWaffles_MCP9808.git|Contributed|MochaWaffles_MCP9808
+https://github.com/koustubh-007/RIOT-ESP32-Arduino.git|Contributed|RIOT ESP32 Client
