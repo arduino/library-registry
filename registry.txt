@@ -10627,3 +10627,4 @@ https://github.com/nickfmbg/GeorgianLCD.git|Contributed|GeorgianLCD
 https://github.com/nulllab-arduino/motor_driver_arduino_lib.git|Contributed|nulllab_motor_driver
 https://github.com/robiduck/Ecoround.git|Contributed|Ecoround
 https://github.com/sparkfun/SparkFun_Septentrio_GNSS.git|Contributed|SparkFun Septentrio GNSS
+https://github.com/bonezegei/Bonezegei_MPU6050.git|Contributed|Bonezegei_MPU6050
