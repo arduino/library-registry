@@ -10632,3 +10632,4 @@ https://github.com/koustubh-007/RIOT-ESP32-Arduino
 https://github.com/mochawaffles/MochaWaffles_LTR329
 https://github.com/mochawaffles/MochaWaffles_VEML7700
 https://github.com/nickfmbg/GeorgianLCD
+https://github.com/nulllab-arduino/motor_driver_arduino_lib
