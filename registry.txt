@@ -10622,3 +10622,4 @@ https://github.com/jon-arduino/ESP32WebDisplay.git|Contributed|ESP32WebDisplay
 https://github.com/mochawaffles/MochaWaffles_MCP9808.git|Contributed|MochaWaffles_MCP9808
 https://github.com/koustubh-007/RIOT-ESP32-Arduino.git|Contributed|RIOT ESP32 Client
 https://github.com/mochawaffles/MochaWaffles_LTR329.git|Contributed|MochaWaffles_LTR329
+https://github.com/mochawaffles/MochaWaffles_VEML7700.git|Contributed|MochaWaffles_VEML7700
