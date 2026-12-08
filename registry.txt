@@ -10625,3 +10625,4 @@ https://github.com/mochawaffles/MochaWaffles_LTR329.git|Contributed|MochaWaffles
 https://github.com/mochawaffles/MochaWaffles_VEML7700.git|Contributed|MochaWaffles_VEML7700
 https://github.com/nickfmbg/GeorgianLCD.git|Contributed|GeorgianLCD
 https://github.com/nulllab-arduino/motor_driver_arduino_lib.git|Contributed|nulllab_motor_driver
+https://github.com/robiduck/Ecoround.git|Contributed|Ecoround
