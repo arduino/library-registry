@@ -10630,3 +10630,4 @@ https://github.com/jon-arduino/ESP32WebDisplay
 https://github.com/mochawaffles/MochaWaffles_MCP9808
 https://github.com/koustubh-007/RIOT-ESP32-Arduino
 https://github.com/mochawaffles/MochaWaffles_LTR329
+https://github.com/mochawaffles/MochaWaffles_VEML7700
