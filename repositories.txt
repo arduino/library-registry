@@ -1,3 +1,10 @@
+https://github.com/nextlabs-iot/nextiot-arduino-core
+https://github.com/nextlabs-iot/nextiot-arduino
+https://github.com/nextlabs-iot/nextiot-arduino-control
+https://github.com/nextlabs-iot/nextiot-arduino-mqtt
+https://github.com/nextlabs-iot/nextiot-arduino-ota
+https://github.com/nextlabs-iot/nextiot-arduino-radio
+https://github.com/nextlabs-iot/nextiot-arduino-setup
 https://github.com/FoxyTech-Git/SDArray
 https://github.com/licheez/makers-lln-mrw
 https://github.com/TEXHOUM/ALPHABOT
