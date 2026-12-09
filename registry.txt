@@ -10637,3 +10637,4 @@ https://github.com/nextlabs-iot/nextiot-arduino-ota.git|Contributed|NextIoTOta
 https://github.com/nextlabs-iot/nextiot-arduino-radio.git|Contributed|NextIoTRadio
 https://github.com/nextlabs-iot/nextiot-arduino-setup.git|Contributed|NextIoTSetup
 https://github.com/G4BY0/oled-virtual-keyboard.git|Contributed|oled-virtual-keyboard
+https://github.com/PeaPodTechnologies/DebugJSON.git|Contributed|DebugJSON
