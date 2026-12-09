@@ -10645,3 +10645,4 @@ https://github.com/tomorrow56/WiFiManagerLite.git|Contributed|WiFiManagerLite
 https://github.com/freeleex/LipoGauge.git|Contributed|LipoGauge
 https://github.com/Beszuuu/BespLib.git|Contributed|BespLib
 https://github.com/Make-Your-School/mks-library.git|Contributed|MakeYourSchool
+https://github.com/PTSolns/I2Connect_VEML7700.git|Contributed|PTSolns_I2Connect_VEML7700
