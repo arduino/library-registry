@@ -10646,3 +10646,4 @@ https://github.com/nulllab-arduino/motor_driver_arduino_lib
 https://github.com/robiduck/Ecoround
 https://github.com/madhukartemba/RD-03E
 https://github.com/G4BY0/oled-virtual-keyboard
+https://github.com/sipeed/SPI2HDMI_Arduino
