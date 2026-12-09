@@ -5720,6 +5720,7 @@ https://github.com/peanut-king-solution/PeanutKing_Soccer
 https://github.com/PeaPodTechnologies/ControlSystemsOS
 https://github.com/PeaPodTechnologies/FiniteStateMachine
 https://github.com/PeaPodTechnologies/I2CIP
+https://github.com/PeaPodTechnologies/DebugJSON
 https://github.com/peetj/Nexgen_Rover
 https://github.com/per1234-org/GPT_Stepper
 https://github.com/per1234-org/LoveButton
