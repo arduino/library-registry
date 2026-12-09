@@ -10653,3 +10653,4 @@ https://github.com/tomorrow56/WiFiManagerLite
 https://github.com/freeleex/LipoGauge
 https://github.com/Beszuuu/BespLib
 https://github.com/Make-Your-School/mks-library
+https://github.com/PTSolns/I2Connect_VEML7700
