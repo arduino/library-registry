@@ -10650,3 +10650,4 @@ https://github.com/sipeed/SPI2HDMI_Arduino
 https://github.com/rmingon/Ziegler
 https://github.com/m5stack/M5Unit-8Angle
 https://github.com/tomorrow56/WiFiManagerLite
+https://github.com/freeleex/LipoGauge
