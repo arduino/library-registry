@@ -10640,3 +10640,4 @@ https://github.com/G4BY0/oled-virtual-keyboard.git|Contributed|oled-virtual-keyb
 https://github.com/PeaPodTechnologies/DebugJSON.git|Contributed|DebugJSON
 https://github.com/sipeed/SPI2HDMI_Arduino.git|Contributed|Sipeed SPI2HDMI
 https://github.com/rmingon/Ziegler.git|Contributed|Ziegler
+https://github.com/m5stack/M5Unit-8Angle.git|Contributed|M5UNIT_8Angle
