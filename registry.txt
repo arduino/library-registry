@@ -10644,3 +10644,4 @@ https://github.com/m5stack/M5Unit-8Angle.git|Contributed|M5UNIT_8Angle
 https://github.com/tomorrow56/WiFiManagerLite.git|Contributed|WiFiManagerLite
 https://github.com/freeleex/LipoGauge.git|Contributed|LipoGauge
 https://github.com/Beszuuu/BespLib.git|Contributed|BespLib
+https://github.com/Make-Your-School/mks-library.git|Contributed|MakeYourSchool
