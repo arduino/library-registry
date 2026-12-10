@@ -9895,7 +9895,7 @@ https://github.com/dstroy0/XPoint
 https://github.com/pcbcupid/PCBCUPID-NAU8325
 https://github.com/pcbcupid/PCBCUPID-MCP79412
 https://github.com/pcbcupid/PCBCUPID-PLAYER
-https://github.com/dstroy0/DeterministicESPAsyncWebServer
+https://github.com/dstroy0/ProtoCore
 https://github.com/OneDevelopmentPL/EasyIR
 https://github.com/HuuPhuoc2411/VN_VOICE
 https://github.com/vic4key/MyOTA
