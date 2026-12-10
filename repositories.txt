@@ -10657,3 +10657,4 @@ https://github.com/PTSolns/I2Connect_VEML7700
 https://github.com/todbot/BlinkM_Arduino
 https://github.com/divelux/coldplungekit
 https://github.com/DFRobot/DFRobot_PeristalticPump_V2
+https://github.com/myelosoft/ChulaWiFi
