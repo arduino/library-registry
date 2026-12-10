@@ -10651,3 +10651,4 @@ https://github.com/divelux/coldplungekit.git|Contributed|ColdPlungeKit
 https://github.com/DFRobot/DFRobot_PeristalticPump_V2.git|Contributed|DFRobot_PeristalticPump_V2
 https://github.com/myelosoft/ChulaWiFi.git|Contributed|ChulaWiFi
 https://github.com/bedaya-dev/bedaya_firmware.git|Contributed|Bedaya
+https://github.com/licheez/makers-lln-nays.git|Contributed|MakersLlnNays
