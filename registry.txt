@@ -10647,3 +10647,4 @@ https://github.com/Beszuuu/BespLib.git|Contributed|BespLib
 https://github.com/Make-Your-School/mks-library.git|Contributed|MakeYourSchool
 https://github.com/PTSolns/I2Connect_VEML7700.git|Contributed|PTSolns_I2Connect_VEML7700
 https://github.com/todbot/BlinkM_Arduino.git|Contributed|BlinkM
+https://github.com/divelux/coldplungekit.git|Contributed|ColdPlungeKit
