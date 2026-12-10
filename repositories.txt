@@ -5720,6 +5720,7 @@ https://github.com/peanut-king-solution/PeanutKing_Soccer
 https://github.com/PeaPodTechnologies/ControlSystemsOS
 https://github.com/PeaPodTechnologies/FiniteStateMachine
 https://github.com/PeaPodTechnologies/I2CIP
+https://github.com/PeaPodTechnologies/DebugJSON
 https://github.com/peetj/Nexgen_Rover
 https://github.com/per1234-org/GPT_Stepper
 https://github.com/per1234-org/LoveButton
@@ -10645,4 +10646,14 @@ https://github.com/nulllab-arduino/motor_driver_arduino_lib
 https://github.com/robiduck/Ecoround
 https://github.com/madhukartemba/RD-03E
 https://github.com/G4BY0/oled-virtual-keyboard
+https://github.com/sipeed/SPI2HDMI_Arduino
+https://github.com/rmingon/Ziegler
+https://github.com/m5stack/M5Unit-8Angle
+https://github.com/tomorrow56/WiFiManagerLite
+https://github.com/freeleex/LipoGauge
+https://github.com/Beszuuu/BespLib
+https://github.com/Make-Your-School/mks-library
+https://github.com/PTSolns/I2Connect_VEML7700
+https://github.com/todbot/BlinkM_Arduino
+https://github.com/divelux/coldplungekit
 https://github.com/DFRobot/DFRobot_PeristalticPump_V2
