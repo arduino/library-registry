@@ -10653,3 +10653,4 @@ https://github.com/myelosoft/ChulaWiFi.git|Contributed|ChulaWiFi
 https://github.com/bedaya-dev/bedaya_firmware.git|Contributed|Bedaya
 https://github.com/licheez/makers-lln-nays.git|Contributed|MakersLlnNays
 https://github.com/UNIT-Electronics-MX/unit_devlab_hx0805c2_library.git|Contributed|DevLab_HX0805C2
+https://github.com/LoRaMesher/LoRaMesher.git|Contributed|LoRaMesher
