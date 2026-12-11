@@ -10657,3 +10657,4 @@ https://github.com/LoRaMesher/LoRaMesher.git|Contributed|LoRaMesher
 https://github.com/sanastasiou/ConsoleCore.git|Contributed|ConsoleCore
 https://github.com/JadirJunior/simpiot-sdk.git|Contributed|SimpIoT
 https://github.com/bhanu-dev-bhanu/AutoConnectIoT.git|Contributed|AutoConnectIoT
+https://github.com/nulllab-arduino/encoder_motor_arduino_lib.git|Contributed|nulllab_encoder_motor
