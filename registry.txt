@@ -10656,3 +10656,4 @@ https://github.com/UNIT-Electronics-MX/unit_devlab_hx0805c2_library.git|Contribu
 https://github.com/LoRaMesher/LoRaMesher.git|Contributed|LoRaMesher
 https://github.com/sanastasiou/ConsoleCore.git|Contributed|ConsoleCore
 https://github.com/JadirJunior/simpiot-sdk.git|Contributed|SimpIoT
+https://github.com/bhanu-dev-bhanu/AutoConnectIoT.git|Contributed|AutoConnectIoT
