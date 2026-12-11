@@ -10668,3 +10668,4 @@ https://github.com/nulllab-arduino/encoder_motor_arduino_lib
 https://github.com/agentruntime-io/edge-arduino
 https://github.com/TheReider/BleKey
 https://github.com/chenbaiju/thingslink-esp-sdk
+https://github.com/Precise-IoT-Labs/SenseCAPPHECLib
