@@ -10665,3 +10665,4 @@ https://github.com/licheez/makers-lln-nays
 https://github.com/LoRaMesher/LoRaMesher
 https://github.com/sanastasiou/ConsoleCore
 https://github.com/JadirJunior/simpiot-sdk
+https://github.com/nulllab-arduino/encoder_motor_arduino_lib
