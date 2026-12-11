@@ -14,7 +14,8 @@ https://github.com/gavinlyonsrepo/NV3007_LTSM
 https://github.com/AJArnovitz/ArnoTek_Serial
 https://github.com/fanfanlatulipe26/RP2040_ppm
 https://github.com/VIDAKHOSHPEY22/Dumirror_Robo
-https://github.com/Project-Liquid/PLIQtronics
+
+https://github.com/bhanu-dev-bhanu/AutoConnectIoT
 https://github.com/BabatundeTsh/DWIN_LCD
 https://github.com/aikopras/RSbusMaster
 https://github.com/modest-iot/modest-iot-nano-framework
