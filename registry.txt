@@ -9952,7 +9952,7 @@ https://github.com/bcan77/CiftPulsar-OTA.git|Contributed|CiftPulsarOTA
 https://github.com/mumanchu/AS7331UVSensor.git|Contributed|AS7331UVSensor
 https://github.com/MADS-NET/arduino_mads.git|Contributed|MadsUnoAgent
 https://github.com/klenov1900-lang/TM1637_6Easy.git|Contributed|TM1637_6Easy
-https://github.com/flova-platform/flova-firmware.git|Contributed|FlovaSDK
+https://github.com/flova-platform/flova-sdk.git|Contributed|FlovaSDK
 https://github.com/ShadowShahriar/Candle.git|Contributed|Candle
 https://github.com/pulsync/pulsync-arduino.git|Contributed|Pulsync
 https://github.com/ktauchathuranga/cc1101-analogfm.git|Contributed|CC1101_AnalogFM
