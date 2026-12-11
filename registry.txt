@@ -10660,3 +10660,4 @@ https://github.com/nulllab-arduino/encoder_motor_arduino_lib.git|Contributed|nul
 https://github.com/agentruntime-io/edge-arduino.git|Contributed|AgentRuntimeEdge
 https://github.com/TheReider/BleKey.git|Contributed|ESP32 BleKey
 https://github.com/chenbaiju/thingslink-esp-sdk.git|Contributed|ThingsLink_ESP_SDK
+https://github.com/Precise-IoT-Labs/SenseCAPPHECLib.git|Contributed|SenseCAPPHECLib
