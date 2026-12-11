@@ -10595,7 +10595,6 @@ https://github.com/FluxGarage/LED-Animator.git|Contributed|FluxGarage LED Animat
 https://github.com/robiduck/Leonardo_v2.git|Contributed|Leonardo_v2
 https://github.com/robiduck/Donatello_v1.git|Contributed|Donatello_v1
 https://github.com/robiduck/Leonardo_v1.git|Contributed|Leonardo_v1
-https://github.com/robiduck/RD_mazesolver.git|Contributed|RD_mazesolver
 https://github.com/robiduck/Quack_v1.git|Contributed|Quack_v1
 https://github.com/cjproc/SMRT_Acceleration_Expt.git|Contributed|SMRT_Acceleration_Expt
 https://github.com/lsdlsd88/I2SRMTSerial.git|Contributed|I2SRMTSerial
