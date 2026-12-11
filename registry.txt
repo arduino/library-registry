@@ -10615,7 +10615,7 @@ https://github.com/jdsantos1994/TankPumpGuard.git|Contributed|TankPumpGuard
 https://github.com/ExpressAI-SWE/DriveKit.git|Contributed|DriveKit
 https://github.com/Formigs/Formigo_RTC_DS3231_TimeTemp.git|Contributed|Formigo_RTC_DS3231_TimeTemp
 https://github.com/Andrisetianabrata/go-hijri-arduino.git|Contributed|GoHijri
-https://github.com/nulllab-arduino/nulllab_ab_encoder_arduino_lib.git|Contributed|nulllab_ab_encoder
+https://github.com/nulllab-arduino/ab_encoder_arduino_lib.git|Contributed|nulllab_ab_encoder
 https://github.com/nextreeid/nextree-iot-firmware.git|Contributed|NextreeIoT
 https://github.com/Gjorgjevikj/yaPushButton.git|Contributed|yaPushButton
 https://github.com/jon-arduino/ESP32WebDisplay.git|Contributed|ESP32WebDisplay
