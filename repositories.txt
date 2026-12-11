@@ -10666,3 +10666,4 @@ https://github.com/sanastasiou/ConsoleCore
 https://github.com/JadirJunior/simpiot-sdk
 https://github.com/nulllab-arduino/encoder_motor_arduino_lib
 https://github.com/agentruntime-io/edge-arduino
+https://github.com/TheReider/BleKey
