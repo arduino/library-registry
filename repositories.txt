@@ -4839,7 +4839,7 @@ https://github.com/m5stack/M5Atomic-EchoBase
 https://github.com/m5stack/DEMO-BOARD
 https://github.com/m5stack/M5_BMM150
 https://github.com/m5stack/M5_EzData
-https://github.com/m5stack/M5-ADS1100
+https://github.com/m5stack/M5-ADS11XX
 https://github.com/m5stack/M5-ADS1115
 https://github.com/m5stack/M5UnitUnified
 https://github.com/m5stack/M5-DLight
