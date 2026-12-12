@@ -10664,3 +10664,4 @@ https://github.com/Precise-IoT-Labs/SenseCAPPHECLib.git|Contributed|SenseCAPPHEC
 https://github.com/chrmlinux/RPINOW.git|Contributed|RPINOW
 https://github.com/NeuraiProject/mlkem-esp32.git|Contributed|mlkem
 https://github.com/adafruit/Adafruit_Jaywalk.git|Recommended|Adafruit Jaywalk
+https://github.com/EITAKU-2026/KeyReader.git|Contributed|KeyReader
