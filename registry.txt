@@ -10673,3 +10673,4 @@ https://github.com/ismailcanernaz/CCIRSelCall.git|Contributed|CCIRSelCall
 https://github.com/syraio/Arduino_AiConnectSerial.git|Contributed|AiConnectSerial
 https://github.com/syraio/Arduino_AiConnectHttp.git|Contributed|AiConnectHTTP
 https://github.com/syraio/Arduino_SyraUOS.git|Contributed|SyraUOS
+https://github.com/njh/ModbusRTUSlaveWithDevId.git|Contributed|ModbusRTUSlaveWithDevId
