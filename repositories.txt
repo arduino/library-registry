@@ -10674,3 +10674,4 @@ https://github.com/TheReider/BleKey
 https://github.com/chenbaiju/thingslink-esp-sdk
 https://github.com/Precise-IoT-Labs/SenseCAPPHECLib
 https://github.com/Gjorgjevikj/HLK_LD2410
+https://github.com/richarddeweerd/esp-manager
