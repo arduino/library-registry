@@ -10670,3 +10670,6 @@ https://github.com/richarddeweerd/esp-manager.git|Contributed|EspManager32
 https://github.com/alper191/NECOB.git|Contributed|NECOB
 https://github.com/yuuki1998-gif/DualSense32.git|Contributed|DualSense32
 https://github.com/ismailcanernaz/CCIRSelCall.git|Contributed|CCIRSelCall
+https://github.com/syraio/Arduino_AiConnectSerial.git|Contributed|AiConnectSerial
+https://github.com/syraio/Arduino_AiConnectHttp.git|Contributed|AiConnectHTTP
+https://github.com/syraio/Arduino_SyraUOS.git|Contributed|SyraUOS
