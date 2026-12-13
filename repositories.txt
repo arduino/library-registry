@@ -1,3 +1,6 @@
+https://github.com/syraio/Arduino_AiConnectSerial
+https://github.com/syraio/Arduino_AiConnectHttp
+https://github.com/syraio/Arduino_SyraUOS
 https://github.com/chrmlinux/RPINOW
 https://github.com/nextlabs-iot/nextiot-arduino-core
 https://github.com/nextlabs-iot/nextiot-arduino
@@ -10673,3 +10676,8 @@ https://github.com/agentruntime-io/edge-arduino
 https://github.com/TheReider/BleKey
 https://github.com/chenbaiju/thingslink-esp-sdk
 https://github.com/Precise-IoT-Labs/SenseCAPPHECLib
+https://github.com/Gjorgjevikj/HLK_LD2410
+https://github.com/richarddeweerd/esp-manager
+https://github.com/alper191/NECOB
+https://github.com/yuuki1998-gif/DualSense32
+https://github.com/ismailcanernaz/CCIRSelCall
