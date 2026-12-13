@@ -10666,3 +10666,4 @@ https://github.com/NeuraiProject/mlkem-esp32.git|Contributed|mlkem
 https://github.com/adafruit/Adafruit_Jaywalk.git|Recommended|Adafruit Jaywalk
 https://github.com/EITAKU-2026/KeyReader.git|Contributed|KeyReader
 https://github.com/Gjorgjevikj/HLK_LD2410.git|Contributed|HLK_LD2410
+https://github.com/richarddeweerd/esp-manager.git|Contributed|EspManager32
