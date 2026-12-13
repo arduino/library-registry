@@ -10677,3 +10677,4 @@ https://github.com/Gjorgjevikj/HLK_LD2410
 https://github.com/richarddeweerd/esp-manager
 https://github.com/alper191/NECOB
 https://github.com/yuuki1998-gif/DualSense32
+https://github.com/ismailcanernaz/CCIRSelCall
