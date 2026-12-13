@@ -5516,6 +5516,7 @@ https://github.com/NitrofMtl/weeklyAlarm
 https://github.com/nitz/Cie1931
 https://github.com/njh/EtherCard
 https://github.com/njh/EtherSia
+https://github.com/njh/ModbusRTUSlaveWithDevId
 https://github.com/nkaaf/Arduino-List
 https://github.com/nkaaf/Arduino-Regression
 https://github.com/nkaaf/Arduino-Signature
