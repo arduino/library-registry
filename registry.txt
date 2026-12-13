@@ -10674,3 +10674,4 @@ https://github.com/syraio/Arduino_AiConnectSerial.git|Contributed|AiConnectSeria
 https://github.com/syraio/Arduino_AiConnectHttp.git|Contributed|AiConnectHTTP
 https://github.com/syraio/Arduino_SyraUOS.git|Contributed|SyraUOS
 https://github.com/njh/ModbusRTUSlaveWithDevId.git|Contributed|ModbusRTUSlaveWithDevId
+https://github.com/ismailcanernaz/StaLta.git|Contributed|StaLta
