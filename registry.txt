@@ -10669,3 +10669,4 @@ https://github.com/Gjorgjevikj/HLK_LD2410.git|Contributed|HLK_LD2410
 https://github.com/richarddeweerd/esp-manager.git|Contributed|EspManager32
 https://github.com/alper191/NECOB.git|Contributed|NECOB
 https://github.com/yuuki1998-gif/DualSense32.git|Contributed|DualSense32
+https://github.com/ismailcanernaz/CCIRSelCall.git|Contributed|CCIRSelCall
