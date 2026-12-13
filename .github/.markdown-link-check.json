@@ -7,6 +7,11 @@
       }
     }
   ],
+  "ignorePatterns": [
+    {
+      "pattern": "^http://downloads\\.arduino\\.cc/libraries/logs/github\\.com/arduino-libraries/Servo$"
+    }
+  ],
   "replacementPatterns": [
     {
       "pattern": "^/",
