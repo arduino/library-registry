@@ -10676,3 +10676,4 @@ https://github.com/syraio/Arduino_SyraUOS.git|Contributed|SyraUOS
 https://github.com/njh/ModbusRTUSlaveWithDevId.git|Contributed|ModbusRTUSlaveWithDevId
 https://github.com/ismailcanernaz/StaLta.git|Contributed|StaLta
 https://github.com/tekkaroo/WidgeterLibrary.git|Contributed|Widgeter
+https://github.com/rooooop5/Max7219.git|Contributed|Max7219Driver
