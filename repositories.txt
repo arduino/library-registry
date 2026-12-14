@@ -10681,3 +10681,4 @@ https://github.com/richarddeweerd/esp-manager
 https://github.com/alper191/NECOB
 https://github.com/yuuki1998-gif/DualSense32
 https://github.com/ismailcanernaz/CCIRSelCall
+https://github.com/AndroidCrypto/DESFire_AC
