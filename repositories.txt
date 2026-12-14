@@ -1,3 +1,4 @@
+https://github.com/rooooop5/Max7219
 https://github.com/syraio/Arduino_AiConnectSerial
 https://github.com/syraio/Arduino_AiConnectHttp
 https://github.com/syraio/Arduino_SyraUOS
