@@ -10697,3 +10697,4 @@ https://github.com/uutzinger/UUtzinger_Fusion
 https://github.com/uutzinger/UUtzinger_ELVH
 https://github.com/uutzinger/UUtzinger_BMI323
 https://github.com/uutzinger/UUtzinger_BMM350
+https://github.com/yvescordier/FastInOut
