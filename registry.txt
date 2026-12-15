@@ -10685,3 +10685,7 @@ https://github.com/DevNgin-org/AirNgin-CoAP.git|Contributed|AirNgin-CoAP
 https://github.com/DevNgin-org/AirNgin-CoAP-STM32-LAN.git|Contributed|AirNgin-CoAP-STM32-LAN
 https://github.com/licheez/makers-lln-picosound.git|Contributed|MakersLLN PicoSound
 https://github.com/HuuPhuoc2411/VN_WebUI.git|Contributed|VN_WebUI
+https://github.com/uutzinger/UUtzinger_Fusion.git|Contributed|UUtzinger_Fusion
+https://github.com/uutzinger/UUtzinger_ELVH.git|Contributed|UUtzinger_ELVH
+https://github.com/uutzinger/UUtzinger_BMI323.git|Contributed|UUtzinger_BMI323
+https://github.com/uutzinger/UUtzinger_BMM350.git|Contributed|UUtzinger_BMM350
