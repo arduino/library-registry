@@ -10689,3 +10689,5 @@ https://github.com/ismailcanernaz/StaLta
 https://github.com/tekkaroo/WidgeterLibrary
 https://github.com/presetslrdev/JC3636W518-Driver
 https://github.com/Hasan-Ayub/MPU6500
+https://github.com/DevNgin-org/AirNgin-CoAP
+https://github.com/DevNgin-org/AirNgin-CoAP-STM32-LAN
