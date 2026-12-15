@@ -1,3 +1,4 @@
+https://github.com/podaen/open-meteoapi
 https://github.com/syraio/Arduino_AiConnectSerial
 https://github.com/syraio/Arduino_AiConnectHttp
 https://github.com/syraio/Arduino_SyraUOS
