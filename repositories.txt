@@ -10701,3 +10701,4 @@ https://github.com/yvescordier/FastInOut
 https://github.com/muhamad-bekti-wibowo/EspHttpClient
 https://github.com/biomixa/powder-scale-kit
 https://github.com/Gjorgjevikj/Ai-Thinker-RD-03
+https://github.com/kekyo/boxrig-artifacts
