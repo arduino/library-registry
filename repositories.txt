@@ -1,3 +1,5 @@
+https://github.com/podaen/open-meteoapi
+https://github.com/rooooop5/Max7219
 https://github.com/syraio/Arduino_AiConnectSerial
 https://github.com/syraio/Arduino_AiConnectHttp
 https://github.com/syraio/Arduino_SyraUOS
@@ -5519,6 +5521,7 @@ https://github.com/NitrofMtl/weeklyAlarm
 https://github.com/nitz/Cie1931
 https://github.com/njh/EtherCard
 https://github.com/njh/EtherSia
+https://github.com/njh/ModbusRTUSlaveWithDevId
 https://github.com/nkaaf/Arduino-List
 https://github.com/nkaaf/Arduino-Regression
 https://github.com/nkaaf/Arduino-Signature
@@ -9301,6 +9304,7 @@ https://github.com/UNIT-Electronics-MX/unit_devlab_ir_library
 https://github.com/UNIT-Electronics-MX/unit_devlab_lm35_library
 https://github.com/UNIT-Electronics-MX/unit_devlab_trafficlight_library
 https://github.com/UNIT-Electronics-MX/unit_devlab_analog_interface_library
+https://github.com/UNIT-Electronics-MX/unit_devlab_buzzer_library
 https://github.com/jmwanderer/tlv.arduino
 https://github.com/PaulNTU/MoonMin-Scanner-Arduino-Library
 https://gitlab.com/Vishal1695/mvswifi_esp32
@@ -10682,3 +10686,23 @@ https://github.com/alper191/NECOB
 https://github.com/yuuki1998-gif/DualSense32
 https://github.com/ismailcanernaz/CCIRSelCall
 https://github.com/AndroidCrypto/DESFire_AC
+https://github.com/ismailcanernaz/StaLta
+https://github.com/tekkaroo/WidgeterLibrary
+https://github.com/presetslrdev/JC3636W518-Driver
+https://github.com/Hasan-Ayub/MPU6500
+https://github.com/DevNgin-org/AirNgin-CoAP
+https://github.com/DevNgin-org/AirNgin-CoAP-STM32-LAN
+https://github.com/licheez/makers-lln-picosound
+https://github.com/HuuPhuoc2411/VN_WebUI
+https://github.com/uutzinger/UUtzinger_Fusion
+https://github.com/uutzinger/UUtzinger_ELVH
+https://github.com/uutzinger/UUtzinger_BMI323
+https://github.com/uutzinger/UUtzinger_BMM350
+https://github.com/yvescordier/FastInOut
+https://github.com/muhamad-bekti-wibowo/EspHttpClient
+https://github.com/biomixa/powder-scale-kit
+https://github.com/Gjorgjevikj/Ai-Thinker-RD-03
+https://github.com/kekyo/boxrig-artifacts
+https://github.com/2ruslan/DeltaMotion
+https://github.com/ngandimoun/chrysty-arduino
+https://github.com/skaygin/min-shell
