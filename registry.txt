@@ -10697,3 +10697,4 @@ https://github.com/kekyo/boxrig-artifacts.git|Contributed|boxrig
 https://github.com/2ruslan/DeltaMotion.git|Contributed|DeltaMotion
 https://github.com/ngandimoun/chrysty-arduino.git|Contributed|Chrysty
 https://github.com/skaygin/min-shell.git|Contributed|MinShell
+https://github.com/AndroidCrypto/DESFire_AC.git|Contributed|DESFire_AC
