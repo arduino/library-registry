@@ -10698,3 +10698,4 @@ https://github.com/uutzinger/UUtzinger_ELVH
 https://github.com/uutzinger/UUtzinger_BMI323
 https://github.com/uutzinger/UUtzinger_BMM350
 https://github.com/yvescordier/FastInOut
+https://github.com/muhamad-bekti-wibowo/EspHttpClient
