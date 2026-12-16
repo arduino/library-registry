@@ -10685,6 +10685,7 @@ https://github.com/richarddeweerd/esp-manager
 https://github.com/alper191/NECOB
 https://github.com/yuuki1998-gif/DualSense32
 https://github.com/ismailcanernaz/CCIRSelCall
+https://github.com/AndroidCrypto/DESFire_AC
 https://github.com/ismailcanernaz/StaLta
 https://github.com/tekkaroo/WidgeterLibrary
 https://github.com/presetslrdev/JC3636W518-Driver
