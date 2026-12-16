@@ -10694,3 +10694,4 @@ https://github.com/muhamad-bekti-wibowo/EspHttpClient.git|Contributed|EspHttpCli
 https://github.com/biomixa/powder-scale-kit.git|Contributed|PowderScaleKit
 https://github.com/Gjorgjevikj/Ai-Thinker-RD-03.git|Contributed|Ai-Thinker-RD-03
 https://github.com/kekyo/boxrig-artifacts.git|Contributed|boxrig
+https://github.com/2ruslan/DeltaMotion.git|Contributed|DeltaMotion
