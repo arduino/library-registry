@@ -10693,3 +10693,4 @@ https://github.com/yvescordier/FastInOut.git|Contributed|FastInOut
 https://github.com/muhamad-bekti-wibowo/EspHttpClient.git|Contributed|EspHttpClient
 https://github.com/biomixa/powder-scale-kit.git|Contributed|PowderScaleKit
 https://github.com/Gjorgjevikj/Ai-Thinker-RD-03.git|Contributed|Ai-Thinker-RD-03
+https://github.com/kekyo/boxrig-artifacts.git|Contributed|boxrig
