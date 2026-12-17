@@ -10705,4 +10705,4 @@ https://github.com/kekyo/boxrig-artifacts
 https://github.com/2ruslan/DeltaMotion
 https://github.com/ngandimoun/chrysty-arduino
 https://github.com/skaygin/min-shell
-https://github.com/yvescordier/InitFileSD
+https://github.com/yvescordier/IniFileSD
