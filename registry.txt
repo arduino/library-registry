@@ -10702,3 +10702,4 @@ https://github.com/yvescordier/IniFileSD.git|Contributed|IniFileSD
 https://github.com/yvescordier/DataFile.git|Contributed|DataFile
 https://github.com/shoaib-git-123/IoTStudio-Arduino.git|Contributed|IoTStudio
 https://github.com/Circuit-Digest/SemLabVoice.git|Contributed|SemLabVoice
+https://github.com/YFROBOT-TM/Yfrobot-SPA06-Library.git|Contributed|Yfrobot-SPA06-Library
