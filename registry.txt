@@ -10701,3 +10701,4 @@ https://github.com/AndroidCrypto/DESFire_AC.git|Contributed|DESFire_AC
 https://github.com/yvescordier/IniFileSD.git|Contributed|IniFileSD
 https://github.com/yvescordier/DataFile.git|Contributed|DataFile
 https://github.com/shoaib-git-123/IoTStudio-Arduino.git|Contributed|IoTStudio
+https://github.com/Circuit-Digest/SemLabVoice.git|Contributed|SemLabVoice
