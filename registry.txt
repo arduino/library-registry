@@ -10709,3 +10709,4 @@ https://github.com/jumainrink/CBKeypad8574.git|Contributed|CBKeypad8574
 https://github.com/licheez/makers-lln-picosonic.git|Contributed|MakersLLN PicoSonic
 https://github.com/mireabdirashidmire-cloud/LinkBridge.git|Contributed|LinkBridge
 https://github.com/lumistem-education/lumistem-lumihome.git|Contributed|LumiHOME
+https://github.com/AdminOceanremote/OceanRemote.git|Contributed|OceanRemote
