@@ -10721,3 +10721,4 @@ https://github.com/lumistem-education/lumistem-lumihome
 https://github.com/AdminOceanremote/OceanRemote
 https://github.com/lumistem-education/lumistem-lumibot
 https://github.com/Paymos-labs/arduino-paymos
+https://github.com/UniRate-API/unirate-arduino
