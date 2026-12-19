@@ -10717,3 +10717,4 @@ https://github.com/UniRate-API/unirate-arduino.git|Contributed|UniRate
 https://github.com/Mahir29Flame/KY040RotaryEncoder.git|Contributed|KY040RotaryEncoder
 https://github.com/Kandul504/TinyEepromCounter.git|Contributed|Tiny EEPROM Counter
 https://github.com/arunpalanoor/coolEyes.git|Contributed|coolEyes
+https://github.com/NodeWave-EA/fota-client.git|Contributed|fota-client
