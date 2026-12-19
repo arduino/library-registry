@@ -10725,3 +10725,4 @@ https://github.com/UniRate-API/unirate-arduino
 https://github.com/Mahir29Flame/KY040RotaryEncoder
 https://github.com/Kandul504/TinyEepromCounter
 https://github.com/arunpalanoor/coolEyes
+https://github.com/NodeWave-EA/fota-client
