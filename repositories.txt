@@ -10723,3 +10723,4 @@ https://github.com/lumistem-education/lumistem-lumibot
 https://github.com/Paymos-labs/arduino-paymos
 https://github.com/UniRate-API/unirate-arduino
 https://github.com/Mahir29Flame/KY040RotaryEncoder
+https://github.com/Kandul504/TinyEepromCounter
