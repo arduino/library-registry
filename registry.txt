@@ -10715,3 +10715,4 @@ https://github.com/Erqos/EQSP32_Lite.git|Contributed|EQSP32_Lite
 https://github.com/Paymos-labs/arduino-paymos.git|Contributed|Paymos
 https://github.com/UniRate-API/unirate-arduino.git|Contributed|UniRate
 https://github.com/Mahir29Flame/KY040RotaryEncoder.git|Contributed|KY040RotaryEncoder
+https://github.com/Kandul504/TinyEepromCounter.git|Contributed|Tiny EEPROM Counter
