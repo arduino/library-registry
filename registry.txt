@@ -10718,3 +10718,4 @@ https://github.com/Mahir29Flame/KY040RotaryEncoder.git|Contributed|KY040RotaryEn
 https://github.com/Kandul504/TinyEepromCounter.git|Contributed|Tiny EEPROM Counter
 https://github.com/arunpalanoor/coolEyes.git|Contributed|coolEyes
 https://github.com/NodeWave-EA/fota-client.git|Contributed|fota-client
+https://github.com/KanatBaran/DeneyapKart-Compat.git|Contributed|DeneyapKart Compat
