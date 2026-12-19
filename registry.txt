@@ -10719,3 +10719,4 @@ https://github.com/Kandul504/TinyEepromCounter.git|Contributed|Tiny EEPROM Count
 https://github.com/arunpalanoor/coolEyes.git|Contributed|coolEyes
 https://github.com/NodeWave-EA/fota-client.git|Contributed|fota-client
 https://github.com/KanatBaran/DeneyapKart-Compat.git|Contributed|DeneyapKart Compat
+https://github.com/ENIAC-Tech/tickey-sdk.git|Contributed|TICKEY
