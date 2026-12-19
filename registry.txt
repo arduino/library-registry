@@ -10713,3 +10713,4 @@ https://github.com/AdminOceanremote/OceanRemote.git|Contributed|OceanRemote
 https://github.com/lumistem-education/lumistem-lumibot.git|Contributed|LumiBOT
 https://github.com/Erqos/EQSP32_Lite.git|Contributed|EQSP32_Lite
 https://github.com/Paymos-labs/arduino-paymos.git|Contributed|Paymos
+https://github.com/UniRate-API/unirate-arduino.git|Contributed|UniRate
