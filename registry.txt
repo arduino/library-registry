@@ -10723,3 +10723,4 @@ https://github.com/ENIAC-Tech/tickey-sdk.git|Contributed|TICKEY
 https://github.com/licheez/makers-lln-picopulse.git|Contributed|MakersLLN PicoPulse
 https://github.com/iotaps/iotaps-library.git|Contributed|IoTAPS
 https://github.com/mrWheel/parserDSMR.git|Contributed|parserDSMR
+https://github.com/mimi-muse-kun/tinyparts.git|Contributed|TinyParts
