@@ -10569,7 +10569,7 @@ https://github.com/nulllab-arduino/aq01_arduino_lib.git|Contributed|nulllab_aq01
 https://github.com/TakamoriRobot/HIRO_RealTime.git|Contributed|HIRO Real Time
 https://github.com/wmacevoy/ACZCPWM.git|Contributed|ACZCPWM
 https://github.com/loic-daigle/HotplateCore.git|Contributed|HotplateCore
-https://github.com/CostelloTechnical/MegaOpcua.git|Contributed|MegaOpcua
+https://github.com/CostelloTechnical/MegaOpcua.git|Contributed|MicroOpcUa
 https://github.com/UNIT-Electronics-MX/unit_fork_devlab_scd4x_library.git|Contributed|DevLab_SCD4x
 https://github.com/sparkfun/SparkFun_Iridium_9604_Library.git|Contributed|SparkFun Iridium 9604
 https://github.com/Agriculture-Service-of-Product-Farm/AgriQLEdge.git|Contributed|AgriQLEdge
