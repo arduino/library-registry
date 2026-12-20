@@ -10729,3 +10729,4 @@ https://github.com/arunpalanoor/coolEyes
 https://github.com/NodeWave-EA/fota-client
 https://github.com/KanatBaran/DeneyapKart-Compat
 https://github.com/ENIAC-Tech/tickey-sdk
+https://github.com/iotaps/iotaps-library
