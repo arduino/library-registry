@@ -10731,3 +10731,4 @@ https://github.com/KanatBaran/DeneyapKart-Compat
 https://github.com/ENIAC-Tech/tickey-sdk
 https://github.com/iotaps/iotaps-library
 https://github.com/mrWheel/parserDSMR
+https://github.com/mimi-muse-kun/tinyparts
