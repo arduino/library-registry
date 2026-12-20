@@ -10724,3 +10724,4 @@ https://github.com/licheez/makers-lln-picopulse.git|Contributed|MakersLLN PicoPu
 https://github.com/iotaps/iotaps-library.git|Contributed|IoTAPS
 https://github.com/mrWheel/parserDSMR.git|Contributed|parserDSMR
 https://github.com/mimi-muse-kun/tinyparts.git|Contributed|TinyParts
+https://github.com/omerfatihozdemir3866-cyber/ESP32S3-DS1302-NTP-Sync.git|Contributed|DS1302_NTP_Sync
