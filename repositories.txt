@@ -10610,7 +10610,7 @@ https://github.com/nulllab-arduino/aq01_arduino_lib
 https://github.com/TakamoriRobot/HIRO_RealTime
 https://github.com/wmacevoy/ACZCPWM
 https://github.com/loic-daigle/HotplateCore
-https://github.com/CostelloTechnical/MegaOpcua
+https://github.com/CostelloTechnical/MicroOpcUa
 https://github.com/Agriculture-Service-of-Product-Farm/AgriQLEdge
 https://github.com/jacksonTC123/MPS20N0040D_Multi
 https://github.com/jacksonTC123/SoftActuator_EKF
