@@ -10736,3 +10736,4 @@ https://github.com/yuuki1998-gif/switchPad32.git|Contributed|switchPad32
 https://github.com/kururin-ittyan/Servostream.git|Contributed|Servostream
 https://github.com/poyeshsoftware/StableSignal.git|Contributed|StableSignal
 https://github.com/profrobertoinfo/RoboKit.git|Contributed|RoboKit
+https://github.com/MMJSmartElectronics/MMJ_Modbus.git|Contributed|MMJ_Modbus
