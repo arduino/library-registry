@@ -10734,3 +10734,4 @@ https://github.com/Reefwing-Software/Reefwing-AVARemote.git|Contributed|AVARemot
 https://github.com/kururin-ittyan/Wirestream.git|Contributed|Wirestream
 https://github.com/yuuki1998-gif/switchPad32.git|Contributed|switchPad32
 https://github.com/kururin-ittyan/Servostream.git|Contributed|Servostream
+https://github.com/poyeshsoftware/StableSignal.git|Contributed|StableSignal
