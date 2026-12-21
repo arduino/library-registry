@@ -6157,6 +6157,7 @@ https://github.com/ReefPOM/OSPOM
 https://github.com/Reefwing-Software/MPU6x00
 https://github.com/Reefwing-Software/reefwing_timer.git
 https://github.com/Reefwing-Software/Reefwing-AHRS.git
+https://github.com/Reefwing-Software/Reefwing-AVARemote
 https://github.com/Reefwing-Software/Reefwing-Filter.git
 https://github.com/Reefwing-Software/Reefwing-imuTypes
 https://github.com/Reefwing-Software/Reefwing-LPS22HB.git
