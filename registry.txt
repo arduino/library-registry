@@ -10725,7 +10725,7 @@ https://github.com/iotaps/iotaps-library.git|Contributed|IoTAPS
 https://github.com/mrWheel/parserDSMR.git|Contributed|parserDSMR
 https://github.com/mimi-muse-kun/tinyparts.git|Contributed|TinyParts
 https://github.com/omerfatihozdemir3866-cyber/ESP32S3-DS1302-NTP-Sync.git|Contributed|DS1302_NTP_Sync
-https://github.com/omerfatihozdemir3866-cyber/Universal-RTC-NTP-Sync.git|Contributed|Universal RTC NTP Sync
+https://github.com/omerfatihozdemir3866-cyber/Universal-RTC-NTP-Sync.git|Contributed|UniversalRtcNtp
 https://github.com/omerfatihozdemir3866-cyber/DS3231-Health.git|Contributed|DS3231Health
 https://github.com/omerfatihozdemir3866-cyber/DS1307-RamJournal.git|Contributed|DS1307RamJournal
 https://github.com/omerfatihozdemir3866-cyber/PCF8563-Countdown.git|Contributed|PCF8563Countdown
