@@ -10731,3 +10731,4 @@ https://github.com/omerfatihozdemir3866-cyber/DS1307-RamJournal.git|Contributed|
 https://github.com/omerfatihozdemir3866-cyber/PCF8563-Countdown.git|Contributed|PCF8563Countdown
 https://github.com/omerfatihozdemir3866-cyber/PCF8523-Trim.git|Contributed|PCF8523Trim
 https://github.com/Reefwing-Software/Reefwing-AVARemote.git|Contributed|AVARemote
+https://github.com/kururin-ittyan/Wirestream.git|Contributed|Wirestream
