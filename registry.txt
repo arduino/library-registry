@@ -10730,3 +10730,4 @@ https://github.com/omerfatihozdemir3866-cyber/DS3231-Health.git|Contributed|DS32
 https://github.com/omerfatihozdemir3866-cyber/DS1307-RamJournal.git|Contributed|DS1307RamJournal
 https://github.com/omerfatihozdemir3866-cyber/PCF8563-Countdown.git|Contributed|PCF8563Countdown
 https://github.com/omerfatihozdemir3866-cyber/PCF8523-Trim.git|Contributed|PCF8523Trim
+https://github.com/Reefwing-Software/Reefwing-AVARemote.git|Contributed|AVARemote
