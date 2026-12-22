@@ -10745,3 +10745,4 @@ https://github.com/kururin-ittyan/Servostream
 https://github.com/poyeshsoftware/StableSignal
 https://github.com/profrobertoinfo/RoboKit
 https://github.com/MMJSmartElectronics/MMJ_Modbus
+https://github.com/MMJSmartElectronics/MMJ_DAC161S997
