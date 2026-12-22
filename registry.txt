@@ -10744,3 +10744,4 @@ https://github.com/ColdBore-RD/mgrs-arduino.git|Contributed|MGRS
 https://github.com/stm32duino/VL53L9CX.git|Contributed|STM32duino VL53L9CX
 https://github.com/stm32duino/X-NUCLEO-53L9A1.git|Contributed|STM32duino X-NUCLEO-53L9A1
 https://github.com/embersync/embersync-arduino.git|Contributed|EmberSync
+https://github.com/107-systems/107-Arduino-MCP2518FD.git|Contributed|107-Arduino-MCP2518FD
