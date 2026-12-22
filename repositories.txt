@@ -10751,3 +10751,4 @@ https://github.com/kururin-ittyan/IMUstream
 https://github.com/ColdBore-RD/mgrs-arduino
 https://github.com/stm32duino/VL53L9CX
 https://github.com/stm32duino/X-NUCLEO-53L9A1
+https://github.com/embersync/embersync-arduino
