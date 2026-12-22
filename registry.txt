@@ -10740,3 +10740,4 @@ https://github.com/MMJSmartElectronics/MMJ_Modbus.git|Contributed|MMJ_Modbus
 https://github.com/MMJSmartElectronics/MMJ_DAC161S997.git|Contributed|MMJ_DAC161S997
 https://github.com/malikit786/SmartIoT-WiFiManager.git|Contributed|SmartIoT-WiFiManager
 https://github.com/kururin-ittyan/IMUstream.git|Contributed|IMUstream
+https://github.com/ColdBore-RD/mgrs-arduino.git|Contributed|MGRS
