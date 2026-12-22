@@ -10755,3 +10755,4 @@ https://github.com/stm32duino/X-NUCLEO-53L9A1
 https://github.com/embersync/embersync-arduino
 https://github.com/pethost-dev/arduino-pethost-status
 https://github.com/styropyr0/SmartPixel
+https://github.com/Oday-q3/ArabicLCD
