@@ -10754,3 +10754,4 @@ https://github.com/stm32duino/VL53L9CX
 https://github.com/stm32duino/X-NUCLEO-53L9A1
 https://github.com/embersync/embersync-arduino
 https://github.com/pethost-dev/arduino-pethost-status
+https://github.com/styropyr0/SmartPixel
