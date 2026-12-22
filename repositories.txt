@@ -10748,5 +10748,6 @@ https://github.com/MMJSmartElectronics/MMJ_Modbus
 https://github.com/MMJSmartElectronics/MMJ_DAC161S997
 https://github.com/malikit786/SmartIoT-WiFiManager
 https://github.com/kururin-ittyan/IMUstream
-
 https://github.com/ColdBore-RD/mgrs-arduino
+https://github.com/stm32duino/VL53L9CX
+https://github.com/stm32duino/X-NUCLEO-53L9A1
