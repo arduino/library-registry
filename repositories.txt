@@ -10756,3 +10756,4 @@ https://github.com/embersync/embersync-arduino
 https://github.com/pethost-dev/arduino-pethost-status
 https://github.com/styropyr0/SmartPixel
 https://github.com/Oday-q3/ArabicLCD
+https://github.com/kururin-ittyan/Camerastream
