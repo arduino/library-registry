@@ -10747,3 +10747,4 @@ https://github.com/embersync/embersync-arduino.git|Contributed|EmberSync
 https://github.com/107-systems/107-Arduino-MCP2518FD.git|Contributed|107-Arduino-MCP2518FD
 https://github.com/pethost-dev/arduino-pethost-status.git|Contributed|PethostStatus
 https://github.com/styropyr0/SmartPixel.git|Contributed|SmartPixel
+https://github.com/Oday-q3/ArabicLCD.git|Contributed|ArabicLCD
