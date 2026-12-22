@@ -10738,3 +10738,4 @@ https://github.com/poyeshsoftware/StableSignal.git|Contributed|StableSignal
 https://github.com/profrobertoinfo/RoboKit.git|Contributed|RoboKit
 https://github.com/MMJSmartElectronics/MMJ_Modbus.git|Contributed|MMJ_Modbus
 https://github.com/MMJSmartElectronics/MMJ_DAC161S997.git|Contributed|MMJ_DAC161S997
+https://github.com/malikit786/SmartIoT-WiFiManager.git|Contributed|SmartIoT-WiFiManager
