@@ -10766,3 +10766,10 @@ https://github.com/trincabot/Trincabot
 https://github.com/hoarding-data/OpenForceGaugeBLE
 https://github.com/metricsis/metricsis-arduino
 https://github.com/alexpg05/tinykw-arduino-en
+https://github.com/alexpg05/tinykw-arduino-fr
+https://github.com/alexpg05/tinykw-arduino-de
+https://github.com/alexpg05/tinykw-arduino-es
+https://github.com/alexpg05/tinykw-arduino-pt
+https://github.com/alexpg05/tinykw-arduino-it
+https://github.com/alexpg05/tinykw-arduino-zh
+https://github.com/alexpg05/tinykw-arduino-ja
