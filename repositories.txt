@@ -10778,3 +10778,4 @@ https://github.com/arabybot/WhatsAppAlerts
 https://github.com/omerfatihozdemir3866-cyber/AutoLCD-I2C
 https://github.com/omerfatihozdemir3866-cyber/DHT-Edge
 https://github.com/ThingsLinker-Libraries/thingslinker-library
+https://github.com/Zapnode-app/zapnode-arduino
