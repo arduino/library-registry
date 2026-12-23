@@ -10749,3 +10749,5 @@ https://github.com/pethost-dev/arduino-pethost-status.git|Contributed|PethostSta
 https://github.com/styropyr0/SmartPixel.git|Contributed|SmartPixel
 https://github.com/Oday-q3/ArabicLCD.git|Contributed|ArabicLCD
 https://github.com/kururin-ittyan/Camerastream.git|Contributed|Camerastream
+https://github.com/joachimhs/BlockuinoPixelArcade.git|Contributed|BlockuinoPixelArcade
+https://github.com/joachimhs/BlockuinoSensors.git|Contributed|BlockuinoSensors
