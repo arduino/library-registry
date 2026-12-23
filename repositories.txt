@@ -1,3 +1,4 @@
+https://github.com/Sakshyam-Upadhayay/XY128_ST77916
 https://github.com/Erqos/EQSP32_Lite
 https://github.com/podaen/open-meteoapi
 https://github.com/rooooop5/Max7219
