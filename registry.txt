@@ -10758,3 +10758,10 @@ https://github.com/NimalarubanGokul/EasyOLED.git|Contributed|EasyOLED
 https://github.com/metricsis/metricsis-arduino.git|Contributed|MetricsisIoT
 https://github.com/tarique0/IoTAlways-Arduino.git|Contributed|IoTAlways
 https://github.com/alexpg05/tinykw-arduino-en.git|Contributed|TinyKW_EN
+https://github.com/alexpg05/tinykw-arduino-fr.git|Contributed|TinyKW_FR
+https://github.com/alexpg05/tinykw-arduino-de.git|Contributed|TinyKW_DE
+https://github.com/alexpg05/tinykw-arduino-es.git|Contributed|TinyKW_ES
+https://github.com/alexpg05/tinykw-arduino-pt.git|Contributed|TinyKW_PT
+https://github.com/alexpg05/tinykw-arduino-it.git|Contributed|TinyKW_IT
+https://github.com/alexpg05/tinykw-arduino-zh.git|Contributed|TinyKW_ZH
+https://github.com/alexpg05/tinykw-arduino-ja.git|Contributed|TinyKW_JA
