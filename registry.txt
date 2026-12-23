@@ -10756,3 +10756,4 @@ https://github.com/hoarding-data/OpenForceGaugeBLE.git|Contributed|OpenForceGaug
 https://github.com/Sakshyam-Upadhayay/XY128_ST77916.git|Contributed|XY128_ST77916
 https://github.com/NimalarubanGokul/EasyOLED.git|Contributed|EasyOLED
 https://github.com/metricsis/metricsis-arduino.git|Contributed|MetricsisIoT
+https://github.com/tarique0/IoTAlways-Arduino.git|Contributed|IoTAlways
