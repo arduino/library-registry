@@ -10753,3 +10753,4 @@ https://github.com/joachimhs/BlockuinoPixelArcade.git|Contributed|BlockuinoPixel
 https://github.com/joachimhs/BlockuinoSensors.git|Contributed|BlockuinoSensors
 https://github.com/trincabot/Trincabot.git|Contributed|Trincabot
 https://github.com/hoarding-data/OpenForceGaugeBLE.git|Contributed|OpenForceGaugeBLE
+https://github.com/Sakshyam-Upadhayay/XY128_ST77916.git|Contributed|XY128_ST77916
