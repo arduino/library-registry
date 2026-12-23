@@ -10774,3 +10774,4 @@ https://github.com/alexpg05/tinykw-arduino-it
 https://github.com/alexpg05/tinykw-arduino-zh
 https://github.com/alexpg05/tinykw-arduino-ja
 https://github.com/arabyhost/DomainExpiry
+https://github.com/arabybot/WhatsAppAlerts
