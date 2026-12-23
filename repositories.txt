@@ -10763,3 +10763,4 @@ https://github.com/joachimhs/BlockuinoPixelArcade
 https://github.com/joachimhs/BlockuinoSensors
 https://github.com/trincabot/Trincabot
 https://github.com/hoarding-data/OpenForceGaugeBLE
+https://github.com/metricsis/metricsis-arduino
