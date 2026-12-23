@@ -10752,3 +10752,4 @@ https://github.com/kururin-ittyan/Camerastream.git|Contributed|Camerastream
 https://github.com/joachimhs/BlockuinoPixelArcade.git|Contributed|BlockuinoPixelArcade
 https://github.com/joachimhs/BlockuinoSensors.git|Contributed|BlockuinoSensors
 https://github.com/trincabot/Trincabot.git|Contributed|Trincabot
+https://github.com/hoarding-data/OpenForceGaugeBLE.git|Contributed|OpenForceGaugeBLE
