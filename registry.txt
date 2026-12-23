@@ -10766,3 +10766,4 @@ https://github.com/alexpg05/tinykw-arduino-it.git|Contributed|TinyKW_IT
 https://github.com/alexpg05/tinykw-arduino-zh.git|Contributed|TinyKW_ZH
 https://github.com/alexpg05/tinykw-arduino-ja.git|Contributed|TinyKW_JA
 https://github.com/arabyhost/DomainExpiry.git|Contributed|DomainExpiry
+https://github.com/arabybot/WhatsAppAlerts.git|Contributed|WhatsAppAlerts
