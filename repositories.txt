@@ -10759,3 +10759,4 @@ https://github.com/Oday-q3/ArabicLCD
 https://github.com/kururin-ittyan/Camerastream
 https://github.com/joachimhs/BlockuinoPixelArcade
 https://github.com/joachimhs/BlockuinoSensors
+https://github.com/trincabot/Trincabot
