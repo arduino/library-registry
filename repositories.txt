@@ -10775,3 +10775,5 @@ https://github.com/alexpg05/tinykw-arduino-zh
 https://github.com/alexpg05/tinykw-arduino-ja
 https://github.com/arabyhost/DomainExpiry
 https://github.com/arabybot/WhatsAppAlerts
+https://github.com/omerfatihozdemir3866-cyber/AutoLCD-I2C
+https://github.com/omerfatihozdemir3866-cyber/DHT-Edge
