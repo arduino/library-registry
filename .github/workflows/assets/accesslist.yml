@@ -34,6 +34,10 @@
   access: deny
   reference: https://github.com/arduino/library-registry/pull/6514#pullrequestreview-2969201873
 - host: github.com
+  name: IRP-Team
+  access: deny
+  reference: https://github.com/arduino/library-registry/pull/9995#pullrequestreview-6499623742
+- host: github.com
   name: jaderobotics-AN
   access: deny
   reference: https://github.com/arduino/library-registry/issues/7270#issuecomment-3551554185
@@ -82,3 +86,7 @@
   name: tremaru
   access: deny
   reference: https://github.com/arduino/library-registry/pull/6697
+- host: github.com
+  name: whichzone-official
+  access: deny
+  reference: https://github.com/arduino/library-registry/pull/9995#pullrequestreview-6499623742
