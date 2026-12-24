@@ -10775,3 +10775,4 @@ https://github.com/zbl1998-sdjn/TetherMath.git|Contributed|TetherMath
 https://github.com/kahvitarjous/kilohinta-arduino.git|Contributed|Kilohinta
 https://github.com/successlcd/SuccessLCD_SevenSegment.git|Contributed|SuccessLCD_SevenSegment
 https://github.com/IRP-team/ChaparLink.git|Contributed|ChaparLink
+https://github.com/hashiiym/FluxClient.git|Contributed|FluxClient
