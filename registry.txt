@@ -10772,3 +10772,4 @@ https://github.com/omerfatihozdemir3866-cyber/DHT-Edge.git|Contributed|DhtEdge
 https://github.com/ThingsLinker-Libraries/thingslinker-library.git|Contributed|ThingsLinker
 https://github.com/Zapnode-app/zapnode-arduino.git|Contributed|Zapnode
 https://github.com/zbl1998-sdjn/TetherMath.git|Contributed|TetherMath
+https://github.com/kahvitarjous/kilohinta-arduino.git|Contributed|Kilohinta
