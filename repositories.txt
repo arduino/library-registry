@@ -10783,3 +10783,4 @@ https://github.com/ThingsLinker-Libraries/thingslinker-library
 https://github.com/Zapnode-app/zapnode-arduino
 https://github.com/zbl1998-sdjn/TetherMath
 https://github.com/successlcd/SuccessLCD_SevenSegment
+https://github.com/hashiiym/FluxClient
