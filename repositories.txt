@@ -10789,3 +10789,4 @@ https://github.com/TMRh20/lwIP-Arduino-Maintained
 https://github.com/carstenkoester/BLEConfig
 https://github.com/carstenkoester/DMXNow
 https://github.com/carstenkoester/WirelessDMXReceiver
+https://github.com/carstenkoester/DMXGadget
