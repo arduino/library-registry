@@ -10779,3 +10779,6 @@ https://github.com/hashiiym/FluxClient.git|Contributed|FluxClient
 https://github.com/Oliver-Yen/WiFi_CSI.ESP32.HumanActivity.git|Contributed|ESP32CSIGAIN
 https://github.com/Karambite/Controller_TCA9548A.git|Contributed|controller_tca9548a
 https://github.com/TMRh20/lwIP-Arduino-Maintained.git|Contributed|lwIP-Arduino-Maintained
+https://github.com/carstenkoester/BLEConfig.git|Contributed|BLEConfig
+https://github.com/carstenkoester/DMXNow.git|Contributed|DMXNow
+https://github.com/carstenkoester/WirelessDMXReceiver.git|Contributed|WirelessDMXReceiver
