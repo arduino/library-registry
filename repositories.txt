@@ -10795,3 +10795,4 @@ https://github.com/ldjin1114-stack/gadgetpush-arduino
 https://github.com/m5stack/M5Unit-Stepmotor
 https://github.com/flashstacks06/SureOTA
 https://github.com/OneDevelopmentPL/SimpleBleSerial
+https://github.com/Arushan2/JkBmsBle
