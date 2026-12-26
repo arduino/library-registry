@@ -10797,3 +10797,4 @@ https://github.com/flashstacks06/SureOTA
 https://github.com/OneDevelopmentPL/SimpleBleSerial
 https://github.com/Arushan2/JkBmsBle
 https://github.com/tabahi/CC1101-universal-radio
+https://github.com/gkeiel/HILcom
