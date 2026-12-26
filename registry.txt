@@ -10784,3 +10784,4 @@ https://github.com/carstenkoester/DMXNow.git|Contributed|DMXNow
 https://github.com/carstenkoester/WirelessDMXReceiver.git|Contributed|WirelessDMXReceiver
 https://github.com/carstenkoester/DMXGadget.git|Contributed|DMXGadget
 https://github.com/ldjin1114-stack/gadgetpush-arduino.git|Contributed|GadgetPush
+https://github.com/m5stack/M5Unit-Stepmotor.git|Contributed|M5Unit-StepMotor
