@@ -10392,7 +10392,7 @@ https://github.com/FelipeDadison/NetSerial
 https://github.com/BOBILLEChristophe/DCC-LocoAddr
 https://github.com/TulioCarmona/TeensyStepDriver
 https://github.com/placidanomaly/Crowpanel_2.1
-https://github.com/ania-7abc/Lcd2004
+https://github.com/ania-7a/Lcd2004
 https://github.com/phm-tuyenn/ps4-esp32-lib
 https://github.com/tkgktyk/analog-mimic-arduino
 https://github.com/thegraywaver/EasyMatter
