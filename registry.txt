@@ -10787,3 +10787,4 @@ https://github.com/ldjin1114-stack/gadgetpush-arduino.git|Contributed|GadgetPush
 https://github.com/m5stack/M5Unit-Stepmotor.git|Contributed|M5Unit-StepMotor
 https://github.com/Karambite/HCSR04.git|Contributed|hcsr04
 https://github.com/flashstacks06/SureOTA.git|Contributed|SureOTA
+https://github.com/OneDevelopmentPL/SimpleBleSerial.git|Contributed|SimpleBleSerial
