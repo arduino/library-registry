@@ -10789,3 +10789,4 @@ https://github.com/Karambite/HCSR04.git|Contributed|hcsr04
 https://github.com/flashstacks06/SureOTA.git|Contributed|SureOTA
 https://github.com/OneDevelopmentPL/SimpleBleSerial.git|Contributed|SimpleBleSerial
 https://github.com/Arushan2/JkBmsBle.git|Contributed|JkBmsBle
+https://github.com/tabahi/CC1101-universal-radio.git|Contributed|CC110-Universal-Radio
