@@ -10800,5 +10800,3 @@ https://github.com/tabahi/CC1101-universal-radio
 https://github.com/gkeiel/HILcom
 https://github.com/Eneon-Technologies/eneon-iot
 https://github.com/Lonely-Binary/LonelyBinaryEPaper
-https://github.com/robotechkingsupport-cloud/SafeTick
-
