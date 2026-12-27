@@ -10802,3 +10802,4 @@ https://github.com/ello-lithuania/arduino-appliance-cost.git|Contributed|Applian
 https://github.com/ello-lithuania/arduino-workshop-units.git|Contributed|WorkshopUnits
 https://github.com/BabatundeTsh/RocketGuidance.git|Contributed|RocketGuidance
 https://github.com/topquark22/TinyCBOR-Embedded.git|Contributed|TinyCBOR-Embedded
+https://github.com/OneDevelopmentPL/SimpleESPWiFi.git|Contributed|SimpleESPWifi
