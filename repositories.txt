@@ -5855,6 +5855,7 @@ https://github.com/plapointe6/HAMqttDevice
 https://github.com/plasmapper/adxl355-arduino
 https://github.com/plasticrake/OpcServer
 https://github.com/platisd/nokia-5110-lcd-library
+https://github.com/safvan13058/ALL_NETWORK_SSLCLIENT
 https://github.com/platisd/smartcar_shield
 https://github.com/PlayingWithFusion/PwFusion_Data_Transfer
 https://github.com/PlayingWithFusion/PwFusion_I2C_Buttons_Arduino_Library
