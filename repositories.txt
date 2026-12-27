@@ -10803,3 +10803,7 @@ https://github.com/Eneon-Technologies/eneon-iot
 https://github.com/Lonely-Binary/LonelyBinaryEPaper
 https://github.com/robotechkingsupport-cloud/SafeTick
 https://github.com/ello-lithuania/arduino-lithuanian-name-days
+https://github.com/ello-lithuania/arduino-garden-watering
+https://github.com/ello-lithuania/arduino-camp-battery
+https://github.com/ello-lithuania/arduino-appliance-cost
+https://github.com/ello-lithuania/arduino-workshop-units
