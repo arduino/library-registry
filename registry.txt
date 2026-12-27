@@ -10795,3 +10795,4 @@ https://github.com/Eneon-Technologies/eneon-iot.git|Contributed|EneonIoT
 https://github.com/Lonely-Binary/LonelyBinaryEPaper.git|Contributed|Lonely Binary EPaper
 https://github.com/robotechkingsupport-cloud/SafeTick.git|Contributed|SafeTick
 https://github.com/safvan13058/ALL_NETWORK_SSLCLIENT.git|Contributed|SSLCLIENT_ALL_NETWORK
+https://github.com/ello-lithuania/arduino-lithuanian-name-days.git|Contributed|LithuanianNameDays
