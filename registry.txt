@@ -10800,3 +10800,4 @@ https://github.com/ello-lithuania/arduino-garden-watering.git|Contributed|Garden
 https://github.com/ello-lithuania/arduino-camp-battery.git|Contributed|CampBattery
 https://github.com/ello-lithuania/arduino-appliance-cost.git|Contributed|ApplianceCost
 https://github.com/ello-lithuania/arduino-workshop-units.git|Contributed|WorkshopUnits
+https://github.com/BabatundeTsh/RocketGuidance.git|Contributed|RocketGuidance
