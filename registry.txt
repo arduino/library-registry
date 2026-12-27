@@ -10801,3 +10801,4 @@ https://github.com/ello-lithuania/arduino-camp-battery.git|Contributed|CampBatte
 https://github.com/ello-lithuania/arduino-appliance-cost.git|Contributed|ApplianceCost
 https://github.com/ello-lithuania/arduino-workshop-units.git|Contributed|WorkshopUnits
 https://github.com/BabatundeTsh/RocketGuidance.git|Contributed|RocketGuidance
+https://github.com/topquark22/TinyCBOR-Embedded.git|Contributed|TinyCBOR-Embedded
