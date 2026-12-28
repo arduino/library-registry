@@ -10814,3 +10814,4 @@ https://github.com/Majrooo/ChronoTimer.git|Contributed|ChronoTimer
 https://github.com/topquark22/PinBridge.git|Contributed|PinBridge
 https://github.com/Deepaktech/UniversalOLED.git|Contributed|UniversalOLED
 https://github.com/agrahub/piddy.git|Contributed|Piddy
+https://github.com/feslehrer/ESP32_Carrier_Board.git|Contributed|ESP32_Carrier_Board
