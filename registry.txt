@@ -10808,3 +10808,4 @@ https://github.com/kururin-ittyan/RAMstream.git|Contributed|RAMstream
 https://github.com/kururin-ittyan/TFTstream.git|Contributed|TFTstream
 https://github.com/kururin-ittyan/deepstream.git|Contributed|deepstream
 https://github.com/kururin-ittyan/WiFistream.git|Contributed|WiFistream
+https://github.com/kururin-ittyan/BLEstream.git|Contributed|BLEstream
