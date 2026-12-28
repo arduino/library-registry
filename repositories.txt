@@ -17,6 +17,7 @@ https://github.com/nextlabs-iot/nextiot-arduino-core
 https://github.com/tarique0/IoTAlways-Arduino
 https://github.com/nextlabs-iot/nextiot-arduino
 https://github.com/nextlabs-iot/nextiot-arduino-control
+https://github.com/kururin-ittyan/WiFistream
 https://github.com/nextlabs-iot/nextiot-arduino-mqtt
 https://github.com/nextlabs-iot/nextiot-arduino-ota
 https://github.com/nextlabs-iot/nextiot-arduino-radio
