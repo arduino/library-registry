@@ -10822,3 +10822,4 @@ https://github.com/OneDevelopmentPL/SimpleESPWiFi
 https://github.com/Majrooo/ChronoTimer
 https://github.com/Deepaktech/UniversalOLED
 https://github.com/feslehrer/ESP32_Carrier_Board
+https://github.com/martinopletal/oplelabs-sdk-arduino
