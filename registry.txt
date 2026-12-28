@@ -10819,3 +10819,4 @@ https://github.com/martinopletal/oplelabs-sdk-arduino.git|Contributed|OpleLabsSD
 https://github.com/ShashankJangid/ESPBasics.git|Contributed|ESPBasics
 https://github.com/openenginetelemetry/open-engine-telemetry-arduino.git|Contributed|OpenEngineTelemetry
 https://github.com/david48483/NowTree.git|Contributed|NowTree
+https://github.com/francescodelucia/ST7793_ESP32.git|Contributed|ST7793_ESP32
