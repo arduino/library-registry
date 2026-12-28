@@ -10811,3 +10811,4 @@ https://github.com/kururin-ittyan/WiFistream.git|Contributed|WiFistream
 https://github.com/kururin-ittyan/BLEstream.git|Contributed|BLEstream
 https://github.com/kururin-ittyan/ROMstream.git|Contributed|ROMstream
 https://github.com/Majrooo/ChronoTimer.git|Contributed|ChronoTimer
+https://github.com/topquark22/PinBridge.git|Contributed|PinBridge
