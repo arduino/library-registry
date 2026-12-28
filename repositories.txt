@@ -4516,7 +4516,20 @@ https://github.com/khoih-prog/WiFiManager_RP2040W
 https://github.com/khoih-prog/WiFiManager_RP2040W_Lite
 https://github.com/khoih-prog/WiFiManager_RTL8720
 https://github.com/khoih-prog/WiFiMulti_Generic
-https://github.com/khoih-xxxx/xxxxxxxxxxxxxxxx	xxxxx://xxxxxx.xxx/xxxxx-xxxx/xxxxxxxxxxxxx	xxxxx://xxxxxx.xxx/xxxxx-xxxx/xxxxxxxxxxxxxxxxxxxxx	xxxxx://xxxxxx.xxx/xxxxx-xxxx/xxxxxxxxxxxxxxxxxxxxxxx	xxxxx://xxxxxx.xxx/xxxxxxxxxxxx/xxx-xxxxxx-xxxxxxx	xxxxx://xxxxxx.xxx/xxxxxxx/xxxx-xxxx-xxxxxx	xxxxx://xxxxxx.xxx/xxxx-xxxxxxxx/xxxxxxxxxxxxxxxxxx	xxxxx://xxxxxx.xxx/xxxxxxxx/xxxxx	xxxxx://xxxxxx.xxx/xxxxxxxxxxxxx/xxxxxxxx	xxxxx://xxxxxx.xxx/xxxxxxxx/xxxxxx-xxxxxxxx	xxxxx://xxxxxx.xxx/xxxxxxxx/xxxxxxxxxxxxxx	xxxxx://xxxxxx.xxx/xxxxxxxx/xxxx-xxxxxxxxxxx	xxxxx://xxxxxx.xxx/xxxxxxxx/xxxxxxxxx	xxxxx://github.com/kimble4/CrossMgrLapCounter
+https://github.com/khoih-prog/WiFiNINA_Generic
+https://github.com/khoih-prog/WiFiWebServer
+https://github.com/khoih-prog/WiFiWebServer_RTL8720
+https://github.com/khoih-prog/WIOTerminal_WiFiManager
+https://github.com/Khuuxuanngoc/DHT-sensor-library
+https://github.com/kigster/back-seat-driver
+https://github.com/kike-canaries/canairio_sensorlib
+https://github.com/kikuchan/pngle
+https://github.com/killer0071234/esp_abus
+https://github.com/kimballa/button-debounce
+https://github.com/kimballa/PyArduinoDebug
+https://github.com/kimballa/tiny-collections
+https://github.com/kimballa/uiwidgets
+https://github.com/kimble4/CrossMgrLapCounter
 https://github.com/Kineis/ArduinoKim
 https://github.com/Kineis/KIM_Arduino_Library
 https://github.com/kingmathers313/FHEM_Arduino
