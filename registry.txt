@@ -10806,3 +10806,4 @@ https://github.com/OneDevelopmentPL/SimpleESPWiFi.git|Contributed|SimpleESPWifi
 https://github.com/ward-abdelhafez/Bio-DSP.git|Contributed|Bio-DSP
 https://github.com/kururin-ittyan/RAMstream.git|Contributed|RAMstream
 https://github.com/kururin-ittyan/TFTstream.git|Contributed|TFTstream
+https://github.com/kururin-ittyan/deepstream.git|Contributed|deepstream
