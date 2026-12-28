@@ -24,6 +24,7 @@ https://github.com/nextlabs-iot/nextiot-arduino-ota
 https://github.com/nextlabs-iot/nextiot-arduino-radio
 https://github.com/nextlabs-iot/nextiot-arduino-setup
 https://github.com/FoxyTech-Git/SDArray
+https://github.com/kururin-ittyan/BLEstream
 https://github.com/licheez/makers-lln-mrw
 https://github.com/TEXHOUM/ALPHABOT
 https://github.com/Hsabit/MOTOR_TB6612FNG
