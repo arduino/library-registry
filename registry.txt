@@ -10816,3 +10816,4 @@ https://github.com/Deepaktech/UniversalOLED.git|Contributed|UniversalOLED
 https://github.com/agrahub/piddy.git|Contributed|Piddy
 https://github.com/feslehrer/ESP32_Carrier_Board.git|Contributed|ESP32_Carrier_Board
 https://github.com/martinopletal/oplelabs-sdk-arduino.git|Contributed|OpleLabsSDK
+https://github.com/ShashankJangid/ESPBasics.git|Contributed|ESPBasics
