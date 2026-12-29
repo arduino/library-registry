@@ -1,3 +1,4 @@
+https://github.com/akarievents/SoundExposure
 https://github.com/openenginetelemetry/open-engine-telemetry-arduino
 https://github.com/topquark22/PinBridge
 https://github.com/kururin-ittyan/ROMstream
