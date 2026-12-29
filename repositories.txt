@@ -10834,3 +10834,4 @@ https://github.com/AmongUS987/VanBusRP2040
 https://github.com/Abdullah-Titu/EasyLora_By_T2
 https://github.com/neittien0110/WiFiConf
 https://github.com/supurazako/moqumoqu-arduino
+https://github.com/arduinoclassroom/StripTFT
