@@ -10824,3 +10824,4 @@ https://github.com/thingface-com/thingface-arduino.git|Contributed|ThingFace
 https://github.com/vincentkoc/halfpane.git|Contributed|Halfpane
 https://github.com/AmongUS987/VanBusRP2040.git|Contributed|VanBusRP2040
 https://github.com/Abdullah-Titu/EasyLora_By_T2.git|Contributed|EasyLora_By_T2
+https://github.com/supurazako/moqumoqu-arduino.git|Contributed|Moqumoqu
