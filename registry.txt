@@ -10827,3 +10827,4 @@ https://github.com/Abdullah-Titu/EasyLora_By_T2.git|Contributed|EasyLora_By_T2
 https://github.com/supurazako/moqumoqu-arduino.git|Contributed|Moqumoqu
 https://github.com/neittien0110/WiFiConf.git|Contributed|WiFiConf
 https://github.com/akarievents/SoundExposure.git|Contributed|SoundExposure
+https://github.com/arduinoclassroom/StripTFT.git|Contributed|StripTFT
