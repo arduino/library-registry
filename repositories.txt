@@ -3446,11 +3446,11 @@ https://github.com/fsender/readguy
 https://github.com/fterrier/dwarf433
 https://github.com/ftjuh/I2Cwrapper
 https://github.com/ftjuh/RCWL_1X05
-https://github.com/FTTechBrasil/AqualaboSensor
-https://github.com/FTTechBrasil/FTTech_SAMD51_Clicks
-https://github.com/FTTechBrasil/FTTech_Swarm
-https://github.com/FTTechBrasil/FTTech_XBee
-https://github.com/FTTechBrasil/FTTech-LoRaWAN
+https://github.com/TMXTechHQ/AqualaboSensor
+https://github.com/TMXTechHQ/FTTech_SAMD51_Clicks
+https://github.com/TMXTechHQ/FTTech_Swarm
+https://github.com/TMXTechHQ/FTTech_XBee
+https://github.com/TMXTechHQ/FTTech-LoRaWAN
 https://github.com/fu-hsi/FuGPS
 https://github.com/fu-hsi/PMS
 https://github.com/full-stack-ex/tiny-template-engine-arduino
