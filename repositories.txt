@@ -1,5 +1,5 @@
 https://github.com/openenginetelemetry/open-engine-telemetry-arduino
-https://github.com/topquark22/PinBridge
+https://github.com/topquark22/PinBridge-Arduino
 https://github.com/kururin-ittyan/ROMstream
 https://github.com/kururin-ittyan/RAMstream
 https://github.com/ward-abdelhafez/Bio-DSP
