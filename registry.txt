@@ -10826,3 +10826,4 @@ https://github.com/AmongUS987/VanBusRP2040.git|Contributed|VanBusRP2040
 https://github.com/Abdullah-Titu/EasyLora_By_T2.git|Contributed|EasyLora_By_T2
 https://github.com/supurazako/moqumoqu-arduino.git|Contributed|Moqumoqu
 https://github.com/neittien0110/WiFiConf.git|Contributed|WiFiConf
+https://github.com/akarievents/SoundExposure.git|Contributed|SoundExposure
