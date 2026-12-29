@@ -10822,3 +10822,4 @@ https://github.com/david48483/NowTree.git|Contributed|NowTree
 https://github.com/francescodelucia/ST7793_ESP32.git|Contributed|ST7793_ESP32
 https://github.com/thingface-com/thingface-arduino.git|Contributed|ThingFace
 https://github.com/vincentkoc/halfpane.git|Contributed|Halfpane
+https://github.com/AmongUS987/VanBusRP2040.git|Contributed|VanBusRP2040
