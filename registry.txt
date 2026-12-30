@@ -10833,3 +10833,5 @@ https://github.com/zengd337-cpu/Yuxiang-HT1621-SegmentLCD.git|Contributed|Yuxian
 https://github.com/DanielKnoop/homee-api-esp32.git|Contributed|homee-api-esp32
 https://github.com/BeanieBob/MsfListener.git|Contributed|MsfListener
 https://github.com/S-Panta/HydroServerClient.git|Contributed|HydroServerClient
+https://github.com/Alfanmalcpc/VegaProtocol.git|Contributed|VegaProtocol
+https://github.com/Alfanmalcpc/SpandaProtocol.git|Contributed|SpandaProtocol
