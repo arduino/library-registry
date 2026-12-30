@@ -10832,3 +10832,4 @@ https://github.com/onceuponajuan/EnderScreen.git|Contributed|EnderScreen
 https://github.com/zengd337-cpu/Yuxiang-HT1621-SegmentLCD.git|Contributed|Yuxiang_HT1621_SegmentLCD
 https://github.com/DanielKnoop/homee-api-esp32.git|Contributed|homee-api-esp32
 https://github.com/BeanieBob/MsfListener.git|Contributed|MsfListener
+https://github.com/S-Panta/HydroServerClient.git|Contributed|HydroServerClient
