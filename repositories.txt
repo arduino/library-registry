@@ -10837,3 +10837,4 @@ https://github.com/neittien0110/WiFiConf
 https://github.com/supurazako/moqumoqu-arduino
 https://github.com/arduinoclassroom/StripTFT
 https://github.com/onceuponajuan/EnderScreen
+https://github.com/DanielKnoop/homee-api-esp32
