@@ -4305,7 +4305,7 @@ https://github.com/ohad32/FireBase32.git|Contributed|FireBase32
 https://github.com/ruiseixasm/Robust-EEPROM.git|Contributed|Robust-EEPROM
 https://github.com/stm32duino/VL53L5CX.git|Contributed|STM32duino VL53L5CX
 https://github.com/stm32duino/X-NUCLEO-53L5A1.git|Contributed|STM32duino X-NUCLEO-53L5A1
-https://github.com/FTTechBrasil/FTTech_Swarm.git|Contributed|FTTech Swarm
+https://github.com/TMXTechHQ/FTTech_Swarm.git|Contributed|FTTech Swarm
 https://github.com/ArduinoGetStarted/Analog-Keypad.git|Contributed|ezAnalogKeypad
 https://github.com/ArtronShop/Artron_DS1338.git|Contributed|Artron DS1338
 https://github.com/Matrix-Robotics/MatrixLaserSensor.git|Contributed|Matrix Laser Sensor
