@@ -10829,3 +10829,4 @@ https://github.com/neittien0110/WiFiConf.git|Contributed|WiFiConf
 https://github.com/akarievents/SoundExposure.git|Contributed|SoundExposure
 https://github.com/arduinoclassroom/StripTFT.git|Contributed|StripTFT
 https://github.com/onceuponajuan/EnderScreen.git|Contributed|EnderScreen
+https://github.com/zengd337-cpu/Yuxiang-HT1621-SegmentLCD.git|Contributed|Yuxiang_HT1621_SegmentLCD
