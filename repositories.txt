@@ -8357,6 +8357,7 @@ https://github.com/Zanduino/RotaryEncoder
 https://github.com/Zanduino/SmoothLED
 https://github.com/Zanduino/SmoothLED_8bit
 https://github.com/Zanduino/VCNL4010
+https://github.com/zengd337-cpu/Yuxiang-HT1621-SegmentLCD
 https://github.com/Zentser/esp-zentser-sdk
 https://github.com/Zeppelin500/MBusinoLib
 https://github.com/Zerfoinder/EasyPin
