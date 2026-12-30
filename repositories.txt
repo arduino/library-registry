@@ -10840,3 +10840,5 @@ https://github.com/onceuponajuan/EnderScreen
 https://github.com/DanielKnoop/homee-api-esp32
 https://github.com/BeanieBob/MsfListener
 https://github.com/S-Panta/HydroServerClient
+https://github.com/Alfanmalcpc/VegaProtocol
+https://github.com/Alfanmalcpc/SpandaProtocol
