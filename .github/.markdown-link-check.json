@@ -7,6 +7,17 @@
       }
     }
   ],
+  "ignorePatterns": [
+    {
+      "pattern": "^http://downloads\\.arduino\\.cc/libraries/logs/github\\.com/arduino-libraries/Servo$"
+    }
+  ],
+  "replacementPatterns": [
+    {
+      "pattern": "^/",
+      "replacement": "{{BASEURL}}/"
+    }
+  ],
   "retryOn429": true,
   "retryCount": 3,
   "aliveStatusCodes": [200, 206]

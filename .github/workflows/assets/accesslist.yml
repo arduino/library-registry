@@ -34,6 +34,10 @@
   access: deny
   reference: https://github.com/arduino/library-registry/pull/6514#pullrequestreview-2969201873
 - host: github.com
+  name: IRP-Team
+  access: deny
+  reference: https://github.com/arduino/library-registry/pull/9995#pullrequestreview-6499623742
+- host: github.com
   name: jaderobotics-AN
   access: deny
   reference: https://github.com/arduino/library-registry/issues/7270#issuecomment-3551554185
@@ -41,6 +45,10 @@
   name: kelasrobot
   access: deny
   reference: https://github.com/arduino/library-registry/pull/5706#issuecomment-2588923290
+- host: github.com
+  name: Mirco850
+  access: deny
+  reference: https://github.com/arduino/library-registry/pull/9193#pullrequestreview-5296471135
 # This account was created to circumvent the access revocation on their original github.com/Rafeul1997 account.
 - host: github.com
   name: Rafeul-1997
@@ -59,6 +67,14 @@
   access: deny
   reference: https://github.com/arduino/library-registry/issues/7350#issuecomment-3611960375
 - host: github.com
+  name: SHoysala04
+  access: deny
+  reference: https://github.com/arduino/library-registry/issues/9287#issuecomment-6007524947
+- host: github.com
+  name: Tunasha
+  access: deny
+  reference: https://github.com/arduino/library-registry/issues/9091#issuecomment-5706708788
+- host: github.com
   name: vpbharath
   access: deny
   reference: https://github.com/arduino/library-registry/pull/4873#issuecomment-2589138298
@@ -70,3 +86,7 @@
   name: tremaru
   access: deny
   reference: https://github.com/arduino/library-registry/pull/6697
+- host: github.com
+  name: whichzone-official
+  access: deny
+  reference: https://github.com/arduino/library-registry/pull/9995#pullrequestreview-6499623742
