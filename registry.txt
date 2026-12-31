@@ -10838,3 +10838,6 @@ https://github.com/Alfanmalcpc/SpandaProtocol.git|Contributed|SpandaProtocol
 https://github.com/kantiai/KantiTTS.git|Contributed|KantiTTS
 https://github.com/veersingh671/ESP-NOW-Pro.git|Contributed|esp-now-pro
 https://github.com/admin3314/ViraMedar_Weather.git|Contributed|ViraMedar Weather
+https://github.com/syraio/Arduino_AiConnectMCP.git|Contributed|AiConnectMCP
+https://github.com/syraio/Arduino_RemoteAccess.git|Contributed|SyraRemoteAccess
+https://github.com/syraio/Arduino_AiConnectRemote.git|Contributed|AiConnectRemote
