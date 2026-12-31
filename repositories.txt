@@ -13,6 +13,9 @@ https://github.com/Erqos/EQSP32_Lite
 https://github.com/podaen/open-meteoapi
 https://github.com/rooooop5/Max7219
 https://github.com/IRP-team/ChaparLink
+https://github.com/syraio/Arduino_AiConnectMCP
+https://github.com/syraio/Arduino_RemoteAccess
+https://github.com/syraio/Arduino_AiConnectRemote
 https://github.com/syraio/Arduino_AiConnectSerial
 https://github.com/syraio/Arduino_AiConnectHttp
 https://github.com/syraio/Arduino_SyraUOS
