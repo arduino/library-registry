@@ -10835,3 +10835,4 @@ https://github.com/BeanieBob/MsfListener.git|Contributed|MsfListener
 https://github.com/S-Panta/HydroServerClient.git|Contributed|HydroServerClient
 https://github.com/Alfanmalcpc/VegaProtocol.git|Contributed|VegaProtocol
 https://github.com/Alfanmalcpc/SpandaProtocol.git|Contributed|SpandaProtocol
+https://github.com/kantiai/KantiTTS.git|Contributed|KantiTTS
