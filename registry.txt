@@ -10843,3 +10843,4 @@ https://github.com/syraio/Arduino_RemoteAccess.git|Contributed|SyraRemoteAccess
 https://github.com/syraio/Arduino_AiConnectRemote.git|Contributed|AiConnectRemote
 https://github.com/robertschnuell/Crixel.git|Contributed|Crixel
 https://github.com/mariusmoo/WiFiSettingsJSON.git|Contributed|WiFiSettingsJSON
+https://github.com/automatio-co/automatio-arduino.git|Contributed|Automatio
