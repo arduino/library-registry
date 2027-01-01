@@ -10845,3 +10845,4 @@ https://github.com/robertschnuell/Crixel.git|Contributed|Crixel
 https://github.com/mariusmoo/WiFiSettingsJSON.git|Contributed|WiFiSettingsJSON
 https://github.com/automatio-co/automatio-arduino.git|Contributed|Automatio
 https://github.com/autoconnecto/linkboards-sdk.git|Contributed|LinkBoardsSDK
+https://github.com/lgetsadzexyz/Georgian_BPG_LCD.git|Contributed|Georgian_BPG_LCD
