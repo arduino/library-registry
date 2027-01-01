@@ -10851,3 +10851,4 @@ https://github.com/admin3314/ViraMedar_Weather.git
 https://github.com/robertschnuell/Crixel
 https://github.com/mariusmoo/WiFiSettingsJSON
 https://github.com/automatio-co/automatio-arduino
+https://github.com/autoconnecto/linkboards-sdk
