@@ -10847,3 +10847,4 @@ https://github.com/automatio-co/automatio-arduino.git|Contributed|Automatio
 https://github.com/autoconnecto/linkboards-sdk.git|Contributed|LinkBoardsSDK
 https://github.com/lgetsadzexyz/Georgian_BPG_LCD.git|Contributed|Georgian_BPG_LCD
 https://github.com/oaslananka/adxl355.git|Contributed|ADXL355 C and CPP Driver
+https://github.com/topquark22/MAX31855Lite.git|Contributed|MAX31855Lite
