@@ -1,3 +1,4 @@
+https://github.com/topquark22/MAX31855Lite
 https://github.com/akarievents/SoundExposure
 https://github.com/openenginetelemetry/open-engine-telemetry-arduino
 https://github.com/topquark22/PinBridge
